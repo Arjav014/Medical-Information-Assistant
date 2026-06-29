@@ -93,8 +93,8 @@ def main():
     # 3. Secondary chunking (sub-chunking)
     logger.info("Applying secondary RecursiveCharacterTextSplitter...")
     char_splitter = RecursiveCharacterTextSplitter(
-        chunk_size=500,
-        chunk_overlap=50
+        chunk_size=1000,
+        chunk_overlap=200
     )
     final_chunks = char_splitter.split_documents(all_chunks)
     logger.info(f"Total sub-chunks generated: {len(final_chunks)}")
