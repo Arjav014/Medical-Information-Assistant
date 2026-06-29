@@ -4,4 +4,3 @@ langchain-community
 langchain-groq
 sentence-transformers
 faiss-cpu
-rank-bm25
