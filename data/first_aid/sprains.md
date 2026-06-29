@@ -1,11 +1,28 @@
-# Sprains and Strains
+# Sprains First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/sprainsandstrains.html)
 
-A sprain is a stretched or torn ligament. Ligaments are tissues that connect bones at a joint. Falling, twisting, or getting hit can all cause a sprain. Ankle and wrist sprains are common. Symptoms include pain, swelling, bruising, and being unable to move your joint. You might feel a pop or tear when the injury happens.
+## Overview
+A sprain is a stretch or tear of a ligament (the tough band of fibrous tissue that connects bones to other bones in a joint). Sprains commonly affect the ankles, knees, or wrists.
 
-A strain is a stretched or torn muscle or tendon. Tendons are tissues that connect muscle to bone. Twisting or pulling these tissues can cause a strain. Strains can happen suddenly or develop over time. Back and hamstring muscle strains are common. Many people get strains playing sports. Symptoms include pain, muscle spasms, swelling, and trouble moving the muscle.
+## Immediate Action Steps (First Aid)
+- Follow the **PRICE** protocol:
+-   - **Protect:** Protect the injured joint from further damage (e.g., using a brace, splint, or crutches).
+-   - **Rest:** Avoid activities that cause pain or put weight on the injured joint.
+-   - **Ice:** Apply an ice pack wrapped in a thin towel to the joint for 15-20 minutes, 4-8 times a day, for the first 48 hours to reduce swelling.
+-   - **Compress:** Wrap the joint with an elastic bandage (like an ACE wrap) to provide support and limit swelling. Do not wrap it too tightly.
+-   - **Elevate:** Prop the injured joint up above the level of the heart whenever possible to help drain fluid.
+- Use over-the-counter anti-inflammatory pain relievers (like ibuprofen) if safe.
 
-At first, treatment of both sprains and strains usually involves resting the injured area, icing it, wearing a bandage or device that compresses the area, and medicines. Later treatment might include exercise and physical therapy.
+## What NOT to Do
+- Do not apply direct heat (like hot baths, heating pads) to the joint for the first 48 hours, as heat increases swelling and inflammation.
+- Do not force the joint to bear weight if it is extremely painful or unstable.
 
-NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The joint is visibly deformed or dislocated.
+- The skin over the joint is blue, cold, or numb.
+- You heard or felt a 'pop' and have complete inability to bear weight.
+
+## When to Contact a Doctor
+- If the sprain does not show improvement after 3-5 days.
+- If the joint remains swollen, red, or very stiff.

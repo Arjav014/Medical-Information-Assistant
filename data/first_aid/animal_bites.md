@@ -1,13 +1,29 @@
-# Animal Bites
+# Animal Bites First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/animalbites.html)
 
-Wild animals usually avoid people. They might attack, however, if they feel threatened, are sick, or are protecting their young or territory. Attacks by pets are more common. Animal bites rarely are life-threatening, but if they become infected, you can develop serious medical problems.
+## Overview
+Animal bites from domestic pets or wild animals can cause tissue damage and pose a high risk of bacterial infection or rabies transmission. Prompt first aid and medical evaluation are essential.
 
-## To prevent animal bites and complications from bites
+## Immediate Action Steps (First Aid)
+- Wash the wound immediately and thoroughly with mild soap and warm running water for at least 5 minutes to clear pathogens.
+- Apply gentle, direct pressure with a clean, dry cloth to control minor bleeding.
+- Apply a thin layer of over-the-counter antibiotic ointment to the wound.
+- Cover the bite with a sterile, non-stick bandage or dressing.
+- Elevate the injured limb if possible to help reduce swelling.
+- Seek medical care for any bite that breaks the skin.
 
-- Never pet, handle, or feed unknown animals - Leave snakes alone- Watch your children closely around animals- Vaccinate your cats, ferrets, and dogs against rabies- Spay or neuter your dog to make it less aggressive- Get a tetanus booster if you have not had one recently- Wear boots and long pants when you are in areas with venomous snakes
+## What NOT to Do
+- Do not ignore any bite that breaks the skin, even minor scratches from wild animals or unvaccinated pets.
+- Do not apply tape or tight dressings that seal the wound completely, as some harmful bacteria thrive in anaerobic (oxygen-poor) environments.
+- Do not try to capture the animal yourself. If it is a wild or stray animal, contact animal control immediately.
 
-If an animal bites you, clean the wound with soap and water as soon as possible. Get medical attention if necessary.
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- Severe, uncontrolled bleeding from the bite site.
+- Deep muscle, bone, or joint exposure, or bites to the face, neck, or hands.
+- Signs of shock (pale skin, rapid/shallow breathing, dizziness, or confusion).
+- The bite was caused by an animal behaving erratically or suspected of having rabies.
 
-Centers for Disease Control and Prevention
+## When to Contact a Doctor
+- For any bite that breaks the skin, to evaluate the need for a tetanus booster (if not had in the past 5 years), rabies post-exposure prophylaxis, or prescription oral antibiotics.
+- If the bite shows signs of infection (increased pain, expanding redness, swelling, warmth, or pus draining from the wound).

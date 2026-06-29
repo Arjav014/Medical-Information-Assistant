@@ -1,9 +1,29 @@
-# Nose Injuries and Disorders
+# Nosebleeds First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/noseinjuriesanddisorders.html)
 
-Your nose is important to your health. It filters the air you breathe, removing dust, germs, and irritants. It warms and moistens the air to keep your lungs and tubes that lead to them from drying out. Your nose also contains the nerve cells that help your sense of smell. When there is a problem with your nose, your whole body can suffer. For example, the stuffy nose of the common cold can make it hard for you to breathe, sleep, or get comfortable.
+## Overview
+Nosebleeds (epistaxis) are common and usually minor, caused by dry air, nose picking, or minor trauma. Simple first-aid steps can control most nosebleeds quickly.
 
-## Many problems besides the common cold can affect the nose. They include
+## Immediate Action Steps (First Aid)
+- Have the person sit upright and lean their head slightly forward. Leaning forward prevents blood from draining down the throat.
+- Have the person breathe through their mouth.
+- Pinch the soft, fleshy part of the nose just below the nasal bone using your thumb and index finger.
+- Maintain continuous pressure for at least 10 to 15 minutes without releasing to check.
+- Apply a cold compress or ice pack wrapped in a cloth to the bridge of the nose to help constrict blood vessels.
+- Keep the person quiet and resting. Avoid physical activity for a few hours.
 
-- Deviated septum - a shifting of the wall that divides the nasal cavity into halves- Nasal polyps - soft growths that develop on the lining of your nose or sinuses- Nosebleeds - Rhinitis - inflammation of the nose and sinuses sometimes caused by allergies. The main symptom is a runny nose.- Nasal fractures, also known as a broken nose
+## What NOT to Do
+- Do not lean the person's head backward. This can cause blood to run down the throat, leading to choking, gagging, or vomiting.
+- Do not pack the nose with tissue, cotton swabs, or gauze.
+- Do not blow or pick the nose for several hours after the bleeding stops.
+
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The bleeding does not stop after 20-30 minutes of continuous pressure.
+- The nosebleed is extremely heavy, or blood is pouring down the back of the throat.
+- The nosebleed occurred after a serious head injury or facial trauma.
+- The person feels dizzy, lightheaded, or has difficulty breathing.
+
+## When to Contact a Doctor
+- If you experience frequent or recurrent nosebleeds.
+- If the nosebleeds started after beginning a new medication (like blood thinners).

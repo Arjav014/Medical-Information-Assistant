@@ -1,55 +1,35 @@
-# Refractive Errors
+# Blurred Vision
 
 **Source:** [MedlinePlus](https://medlineplus.gov/refractiveerrors.html)
 
-## What are refractive errors?
+## Overview
+Blurred vision is the loss of sharpness of eyesight, making objects appear out of focus and hazy. It can affect one or both eyes and may develop gradually or suddenly. Blurred vision can be a minor issue resolved with glasses or a symptom of a serious underlying medical condition.
 
-The cornea and lens of your eye bend (refract) light rays to focus them on the retina. Refractive errors happen when the shape of your eye prevents light from focusing correctly on the retina. This causes blurry vision. Changes in the eye's shape affect how light rays bend and focus, leading to vision problems.
+## Common Causes
+- Refractive errors (nearsightedness, farsightedness, astigmatism, or presbyopia)
+- Dry eye syndrome or excessive eye strain (e.g., from digital screens)
+- Cataracts (clouding of the eye lens, common in older adults)
+- Migraine headaches, which can cause temporary visual disturbances (aura)
+- Corneal abrasions, infections, or inflammation
+- Diabetic retinopathy (damage to blood vessels in the retina)
 
-## What causes refractive errors?
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Sudden, severe onset of blurred vision or sudden loss of vision in one or both eyes
+- Eye pain, redness, or sensitivity to light
+- Seeing halos around lights, flashes of light, or a sudden increase in floaters (spots in vision)
+- Blurred vision accompanied by facial drooping, weakness in the arms/legs, or difficulty speaking (signs of stroke)
+- Blurred vision following a head injury or physical trauma to the eye
+- A sensation of a curtain or shadow falling over your field of vision
 
-## Refractive errors can happen when
+## When to Contact a Medical Professional
+- Gradual decline in vision sharpness or difficulty reading or seeing at night
+- Blurred vision that does not improve after resting the eyes or blinking
+- Blurred vision in individuals diagnosed with diabetes (requires urgent screening)
+- Frequent headaches associated with visual activities
 
-- The eyeball is too long or too short.- The cornea changes shape.- The lens becomes less flexible as you age.
-
-Each type of refractive error is different, but they all make it hard to see clearly.
-
-## What are common refractive errors?
-
-## Four common types of refractive errors include
-
-- Nearsightedness (myopia), blurred vision when looking at faraway objects.- Farsightedness (hyperopia), blurred vision when looking at close-up objects.- Astigmatism, blurred or distorted vision at all distances, which can make night vision harder.- Presbyopia, difficulty seeing things up close because the lens becomes less flexible with age. It affects adults in middle age and older and often begins around age 45.
-
-## Who is at risk for refractive errors?
-
-Anyone can have refractive errors. It's the most common type of vision problem. You may be more likely to have one if other family members wear glasses or contact lenses.
-
-Most types of refractive errors start in childhood or are present at birth. Presbyopia is different. Nearly everyone develops it as they age, typically starting around age 45.
-
-## What are the symptoms of refractive errors?
-
-Sometimes you may not notice vision changes right away, which is why regular eye exams are so important.
-
-## The most common symptom is blurred vision. Other symptoms may include
-
-- Double vision- Haziness- Glare or halos around bright lights- A need to squint to see clearly- Headaches- Eye strain or tired eyes- Difficulty focusing when reading or using a computer
-
-If you already wear glasses or contact lenses and notice these symptoms, you may need a new prescription. Tell your eye care specialist if your vision changes or if you have problems with your glasses or contact lenses
-
-## How are refractive errors diagnosed?
-
-An eye care specialist can diagnose refractive errors during a comprehensive eye exam. You'll be tested to see how well you can see at different distances, both with and without corrective lenses (glasses or contact lenses). Your provider may also use special eye drops to dilate (widen) your pupils to check for other eye conditions.
-
-Different eye care specialists may be involved in your care. Here are some of the most common:
-
-- Ophthalmologists are medical doctors who treat eye diseases, prescribe glasses or contact lenses, and perform eye surgery.- Optometrists perform eye exams, diagnose vision problems, and prescribe glasses or contact lenses.- Opticians fit or adjust glasses or contact lenses based on a prescription from your eye care specialist.
-
-## How are refractive errors treated?
-
-## Refractive errors are usually easy to correct with
-
-- Glasses- Contact lenses- Laser eye surgery, in some cases
-
-Your eye care specialist can help choose the best treatment for your vision and lifestyle.
-
-NIH: National Eye Institute
+## Self-Care and Home Remedies
+- Follow the 20-20-20 rule: every 20 minutes, look at something 20 feet away for at least 20 seconds.
+- Ensure proper lighting when reading or working on close tasks.
+- Use over-the-counter lubricating eye drops (artificial tears) if dry eyes are contributing to blurriness.
+- Avoid rubbing your eyes, which can worsen irritation or scratch the cornea.
+- Ensure eye prescriptions are up to date and clean contact lenses properly.

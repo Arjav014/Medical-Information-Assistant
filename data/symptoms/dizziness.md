@@ -1,13 +1,37 @@
-# Dizziness and Vertigo
+# Dizziness
 
 **Source:** [MedlinePlus](https://medlineplus.gov/dizzinessandvertigo.html)
 
-When you're dizzy, you may feel lightheaded, woozy, or disoriented. If you feel like you or the room are spinning, you have vertigo. These feelings may make you lose your balance.
+## Overview
+Dizziness is a broad term used to describe a range of sensations, including feeling lightheaded, woozy, unsteady on your feet, or experiencing vertigo. Vertigo is the specific sensation that you or your surroundings are spinning or moving when there is no actual motion. Dizziness is a common symptom that can stem from minor issues like dehydration or serious medical disorders.
 
-Dizziness can have many different causes. A sudden drop in blood pressure or being dehydrated can make you dizzy. Many people feel lightheaded if they get up too quickly from sitting or lying down. Certain medicines and problems with your inner ear may cause dizziness. So can motion sickness. Sometimes dizziness can be a symptom of other disorders.
+## Common Causes
+- Inner ear disturbances, such as Benign Paroxysmal Positional Vertigo (BPPV), labyrinthitis, or Meniere's disease
+- Dehydration or overheating
+- Sudden drop in blood pressure (orthostatic hypotension), often when standing up too quickly
+- Hypoglycemia (low blood sugar) or anemia
+- Anxiety, stress, or panic attacks
+- Side effects of prescription medications (e.g., blood pressure drugs, sedatives)
+- Migraine headaches (vestibular migraine)
 
-As people get older, they may have more health problems and take more medicines. This makes them more likely to have problems with dizziness and balance.
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Dizziness accompanied by a sudden, severe headache or a stiff neck
+- Sudden numbness, weakness, or paralysis in the face, arms, or legs (especially on one side)
+- Difficulty speaking, slurred speech, or trouble swallowing
+- Double vision, blurred vision, or sudden loss of vision
+- Chest pain, pressure, or a rapid, irregular heartbeat
+- Fainting (loss of consciousness)
+- Dizziness that occurs after a head injury or physical trauma
 
-Dizziness usually gets better by itself or is easily treated. If you are dizzy often, you should see your health care provider to find the cause.
+## When to Contact a Medical Professional
+- Frequent, severe, or recurrent episodes of dizziness
+- Dizziness that develops suddenly without an apparent cause
+- Dizziness accompanied by hearing loss, ringing in the ears (tinnitus), or fullness in the ear
+- Unsteadiness that makes walking difficult or increases the risk of falls
 
-NIH: National Institutes of Health
+## Self-Care and Home Remedies
+- Sit or lie down immediately when you feel dizzy to prevent falling.
+- Avoid sudden changes in body position, such as standing up too quickly from a lying position.
+- Stay hydrated by drinking plenty of water, especially in hot weather or during exercise.
+- Avoid driving, operating machinery, or climbing ladders if you experience frequent dizziness.
+- Limit caffeine, alcohol, tobacco, and high-salt foods, which can affect circulation and inner ear fluid balance.

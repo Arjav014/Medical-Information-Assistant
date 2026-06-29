@@ -1,39 +1,27 @@
-# Prenatal Care
+# Pregnancy Care Guidelines
 
 **Source:** [MedlinePlus](https://medlineplus.gov/prenatalcare.html)
 
-## What is prenatal care?
+## Overview
+Pregnancy care (prenatal care) guidelines provide health practices to support the mother's health and ensure the healthy growth and development of the fetus throughout pregnancy.
 
-Prenatal care is the health care you get while you are pregnant. It includes your checkups and prenatal testing. Typically, a health care provider specializing in the delivery of babies and the care of pregnant women, such as an obstetrician or a midwife, provides prenatal care.
+## Key Recommendations
+- Schedule a prenatal checkup as soon as you suspect you are pregnant, and attend all follow-up appointments.
+- Take a daily prenatal vitamin containing folic acid (at least 400 to 800 mcg) to help prevent neural tube defects.
+- Eat a balanced diet rich in calcium, iron, protein, and fiber. Ensure all meats, eggs, and seafood are thoroughly cooked to prevent foodborne illness.
+- Stay physically active with safe, low-impact exercises (such as walking, swimming, or prenatal yoga) unless advised otherwise by your doctor.
+- Avoid alcohol, tobacco, recreational drugs, and limit daily caffeine intake to less than 200 mg.
+- Consult your obstetrician before taking any prescription or over-the-counter medications, herbal supplements, or vitamins.
 
-## Why do I need prenatal care?
+## Health Benefits
+- Lowers the risk of pregnancy complications, such as gestational diabetes, preeclampsia, or preterm birth.
+- Supports healthy birth weight and organ development in the baby.
+- Addresses maternal health issues (like anemia or high blood pressure) early.
+- Prepares mothers physically and emotionally for labor and delivery.
 
-Prenatal care can help keep you and your fetus healthy until you're ready to deliver your baby. It lets your provider spot health problems early. Early treatment can cure many problems and prevent others from developing.
+## Common Obstacles and How to Overcome Them
+- **Morning Sickness:** Nausea and vomiting making eating difficult. *How to overcome:* Eat small, frequent meals throughout the day, focus on dry carbohydrates (crackers, toast), sip ginger tea, and discuss options with your doctor if it becomes severe.
+- **Fatigue:** Feeling exhausted, especially in the first and third trimesters. *How to overcome:* Prioritize rest, go to bed earlier, take short naps, and delegate chores.
 
-Every prenatal visit offers you the chance to ask questions about having a healthy pregnancy and preparing for delivery. Talk to your provider about childbirth education classes for you and your partner to help you prepare for the birth of your baby.
-
-## How often do I need prenatal visits?
-
-Your provider will give you a schedule for your prenatal visits. Usually, visits during your pregnancy occur:
-
-- Once a month for weeks 4 through 28- Twice a month for weeks 28 through 36- Weekly for week 36 until your baby is born
-
-If you are over 35 years old or your pregnancy is high risk because of health problems like diabetes or high blood pressure, your provider will probably want to see you more often. You can also expect to see your provider more often as your due date gets closer.
-
-## What happens during prenatal visits?
-
-During prenatal visits, your provider will check your health and carefully monitor your pregnancy until you deliver your baby.
-
-Your first prenatal visit may take a little longer. Your provider will most likely:
-
-- Ask about your health history, including prior pregnancies- Ask about your family's health history- Discuss any health conditions and risk factors that could affect you or your fetus- Do a complete physical exam, including a pelvic exam and Pap test- Review blood, urine, or other routine prenatal lab tests- Check your blood pressure, height, and weight- Discuss a healthy amount of weight gain, healthy eating, and prenatal vitamins- Figure out your due date (when you are 40 weeks pregnant)
-
-## During most visits, your provider will most likely
-
-- Check your blood pressure and weight gain- Measure your abdomen (belly) to check fetal growth once you begin to show- Check the fetal heart rate- Check your hands and feet for swelling- Do routine prenatal tests
-
-Depending on the stage of your pregnancy, you may have additional tests.
-
-Always talk to your provider before you start or stop any medicine. Some medicines can harm your fetus. To help keep yourself and your fetus healthy, avoid substances that could be harmful, such as tobacco, alcohol, and drugs.
-
-Dept. of Health and Human Services Office on Women's Health
+## Additional Safety and Precautions
+- Seek immediate medical attention if you experience emergency warning signs: vaginal bleeding, leaking fluid, severe abdominal pain, sudden swelling of hands/face, persistent headache, visual disturbances, or a significant decrease in fetal movement.

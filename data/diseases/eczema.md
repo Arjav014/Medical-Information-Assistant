@@ -2,14 +2,35 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/eczema.html)
 
-Eczema is a term for several different types of skin swelling. Eczema is also called dermatitis. Most types cause dry, itchy skin and rashes on the face, inside the elbows and behind the knees, and on the hands and feet. Scratching the skin can cause it to turn red, and to swell and itch even more.
+## Overview
+Eczema (atopic dermatitis) is a chronic, inflammatory skin condition characterized by dry, red, and intensely itchy skin patches. It is common in children but can persist or develop in adults.
 
-Eczema is not contagious. The cause of eczema is unknown. It is likely caused by both genetic and environmental factors. Eczema may get better or worse over time, but it is often a long-lasting disease. People who have it may also develop hay fever and asthma.
+## Symptoms
+- Intense itching (pruritus), which is often worse at night
+- Dry, sensitive skin
+- Red to brownish-gray patches, especially on the hands, feet, ankles, wrists, neck, upper chest, and inside bend of elbows/knees
+- Small raised bumps that can leak fluid and crust over when scratched
+- Thickened, cracked, scaly, or raw skin from chronic scratching
 
-The most common type of eczema is atopic dermatitis. It is most common in babies and children, but adults can have it too. As children who have atopic dermatitis grow older, this problem may get better or go away. But sometimes the skin may stay dry and get irritated easily.
+## Causes and Transmission
+- A genetic variation that affects the skin's barrier function, reducing its ability to retain moisture and protect against allergens, irritants, and bacteria.
+- Triggers include dry air, harsh soaps/detergents, stress, specific fabrics (wool), dust mites, and food allergens.
+- Non-contagious condition.
 
-Treatments may include medicines, skin creams, light therapy, and good skin care. You can prevent some types of eczema by avoiding:
+## Treatment and Management
+- Regular use of thick, fragrance-free moisturizers (ointments or creams) immediately after bathing.
+- Topical corticosteroid creams or ointments to reduce swelling, redness, and itching.
+- Topical calcineurin inhibitors (prescription non-steroid creams).
+- Oral antihistamines to help manage severe itching, especially for sleep.
+- Phototherapy (controlled UV light therapy) or systemic biologic treatments (e.g., Dupixent) for moderate-to-severe cases.
 
-- Things that irritate your skin, such as certain soaps, fabrics, and lotions- Stress- Things you are allergic to, such as food, pollen, and animals
+## Possible Risks and Complications
+- Secondary bacterial skin infections (such as impetigo or cellulitis) caused by bacteria (Staph aureus) entering scratched, broken skin.
+- Neurodermatitis: chronic scratching that makes skin permanently thick, leathery, and dark.
+- Sleep disturbances and reduced quality of life due to constant itchiness.
 
-NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases
+## Prevention
+- Moisturize your skin at least twice a day.
+- Identify and avoid known triggers that flare your eczema.
+- Take short (10-15 minute) baths or showers using lukewarm water and mild, unscented soap.
+- Pat dry gently with a towel; do not rub the skin.

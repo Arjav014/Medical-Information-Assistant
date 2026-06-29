@@ -1,35 +1,23 @@
-# Blood Thinners
+# Aspirin
 
 **Source:** [MedlinePlus](https://medlineplus.gov/bloodthinners.html)
 
-## What are blood thinners?
+## Overview
+Aspirin (acetylsalicylic acid) is a nonsteroidal anti-inflammatory drug (NSAID) and a potent antiplatelet agent (often referred to as a blood thinner). It works by blocking certain natural enzymes in the body to reduce pain, fever, and inflammation, and by preventing platelets in the blood from sticking together to form clots.
 
-Blood thinners are medicines that prevent blood clots from forming. They do not break up clots that you already have. But they can stop those clots from getting bigger. It's important to treat blood clots, because clots in your blood vessels and heart can cause heart attacks, strokes, and blockages.
+## Uses
+- Relief of mild to moderate pain (such as headaches, muscle pain, and joint pain) and reduction of fever
+- Reduction of inflammation and swelling associated with inflammatory conditions like rheumatoid arthritis
+- Low-dose prevention (typically 81 mg daily) of heart attacks, ischemic strokes, and blood clot formation in individuals at high risk, under strict medical supervision
 
-## Who needs blood thinners?
+## Side Effects
+- Common side effects include mild stomach upset, indigestion, heartburn, and increased bruising or minor bleeding
+- Gastrointestinal ulcers, irritation, or bleeding (indicated by vomiting blood, coffee-ground-like vomit, or black, tarry stools)
+- Ringing in the ears (tinnitus) or hearing loss, which are signs of aspirin toxicity
+- Allergic reactions, including hives, asthma attacks, or swelling of the face and throat
 
-## You may need a blood thinner if you have
-
-- Certain heart or blood vessel diseases- An abnormal heart rhythm called atrial fibrillation- A heart valve replacement- A risk of blood clots after surgery- Congenital heart defects
-
-## What are the different types of blood thinners?
-
-## There are different types of blood thinners
-
-- Anticoagulants, such as heparin or warfarin (also called Coumadin), slow down your body's process of making clots.- Antiplatelets, such as aspirin and clopidogrel, prevent blood cells called platelets from clumping together to form a clot. Antiplatelets are mainly taken by people who have had a heart attack or stroke.
-
-## How can I take blood thinners safely?
-
-When you take a blood thinner, follow the directions carefully. Blood thinners may interact with certain foods, medicines, vitamins, and alcohol. Make sure that your health care provider knows all of the medicines and supplements you are using.
-
-You may need regular blood tests to check how well your blood is clotting. It is important to make sure that you're taking enough medicine to prevent clots, but not so much that it causes bleeding.
-
-## What are the side effects of blood thinners?
-
-Bleeding is the most common side effect of blood thinners. They can also cause an upset stomach, nausea, and diarrhea.
-
-Other possible side effects can depend on which type of blood thinner that you are taking.
-
-## Call your provider if you have any sign of serious bleeding, such as
-
-- Menstrual bleeding that is much heavier than normal- Red or brown urine- Bowel movements that are red or black- Bleeding from the gums or nose that does not stop quickly- Vomit that is brown or bright red- Coughing up something red- Severe pain, such as a headache or stomachache- Unusual bruising- A cut that does not stop bleeding- A serious fall or bump on the head- Dizziness or weakness
+## Precautions and Warnings
+- **Critical Pediatric Warning:** Never give aspirin to children or teenagers recovering from viral infections (especially chickenpox or influenza) due to the risk of Reye's syndrome. Reye's syndrome is a rare but extremely serious, potentially fatal condition that causes swelling in the brain and liver.
+- Because aspirin thins the blood, it increases the risk of bleeding. Consult a doctor before taking aspirin if you have a history of stomach ulcers, bleeding disorders (like hemophilia), asthma, nasal polyps, or if you are taking other anticoagulants (blood thinners) or NSAIDs.
+- Avoid taking aspirin regularly in late pregnancy (third trimester) as it can cause complications for both mother and fetus.
+- Stop taking aspirin before scheduled surgeries or dental procedures as directed by your surgeon/dentist.

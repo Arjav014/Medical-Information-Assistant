@@ -1,51 +1,28 @@
-# Sleep Disorders
+# Sleep Guidelines
 
 **Source:** [MedlinePlus](https://medlineplus.gov/sleepdisorders.html)
 
-## What is sleep?
+## Overview
+Sleep guidelines focus on sleep hygiene practices that promote consistent, high-quality, and restorative sleep. Getting enough sleep is a fundamental pillar of health, critical for physical recovery, cognitive function, and emotional balance.
 
-While you are sleeping  your brain and body functions are still active. Sleep is a natural process that helps your body restore energy, supports learning and memory, and keeps you healthy.
+## Key Recommendations
+- Maintain a consistent sleep schedule: go to bed and wake up at the same time every day, including weekends.
+- Create a sleep-conducive environment: keep your bedroom dark, quiet, relaxing, and cool (ideally around 60°F to 67°F or 15°C to 19°C).
+- Remove electronic screens (smartphones, tablets, computers, and TVs) from the bedroom, and avoid screen use for at least 30-60 minutes before bed.
+- Avoid large meals, caffeine, and alcohol close to bedtime, as they can disrupt sleep cycles.
+- Engage in regular physical activity during the day, but avoid vigorous workouts close to bedtime.
+- Establish a relaxing pre-sleep wind-down routine (such as reading, taking a warm bath, or listening to calming music).
 
-It's not just the number of hours of sleep you get that matters. The quality of your sleep is also important. During the night, your brain cycles through different stages of non-rapid eye movement (non-REM) sleep and rapid eye movement (REM) sleep. If your sleep is often interrupted, you may not get enough time in certain stages of sleep. Poor-quality sleep does more than make you feel tired. It can affect your physical and mental health, thinking, and daily functioning.
+## Health Benefits
+- Improves memory, learning, concentration, and decision-making capabilities.
+- Strengthens the immune system to help fight off infections.
+- Regulates hormones that control appetite, reducing the risk of weight gain and obesity.
+- Lowers the risk of chronic conditions, including heart disease, high blood pressure, and type 2 diabetes.
 
-## What are sleep disorders?
+## Common Obstacles and How to Overcome Them
+- **Racing Thoughts at Bedtime:** Feeling too stressed to sleep. *How to overcome:* Write a 'to-do' list or journal before bed to empty your mind, and practice relaxation exercises (like progressive muscle relaxation or box breathing) in bed.
+- **Disruptive Sleep Environment:** Nighttime noise or light. *How to overcome:* Use earplugs, white noise machines, blackout curtains, or a comfortable eye mask.
 
-Sleep disorders are conditions that disturb your normal sleep patterns. There are many types of sleep disorders. Some general types include:
-
-- Insomnia, which is trouble falling asleep or staying asleep.- Sleep-related breathing disorders such as sleep apnea, a condition in which you stop breathing for 10 seconds or more during sleep.- Sleep-related movement disorders such as restless leg syndrome (RLS), which involves tingling or prickling sensations in your legs, and a strong urge to move them.- Hypersomnia, which is extreme daytime sleepiness. This includes narcolepsy.- Circadian rhythm sleep-wake disorders, which are problems falling asleep or waking up at the right times. This may be due to shift work or jet lag.- Parasomnia, which is unusual behaviors during sleep or while falling asleep or waking up. This may include sleepwalking, talking, or eating during sleep.
-
-Some people who feel tired during the day have a true sleep disorder, while others simply don't get enough sleep. The amount of sleep you need depends on your age, lifestyle, health, and sleep patterns. Most adults need about 7-9 hours each night.
-
-## What causes sleep disorders?
-
-## There are different causes for different sleep disorders. They may include
-
-- Other health conditions, such as heart disease, lung disease, nerve disorders, or pain- Mental illnesses, including depression and anxiety- Medicines- Genetics
-
-Sometimes the cause is unknown.
-
-## Other factors that may contribute to sleep problems include
-
-- Using caffeine or alcohol- Having an irregular schedule, such as working the night shift- Aging, since older adults may sleep less, spend less time in deep sleep, and wake easily
-
-## What are the symptoms of sleep disorders?
-
-The symptoms of sleep disorders depend on the specific disorder. Some signs that you may have a sleep disorder include that:
-
-- You regularly take more than 30 minutes to fall asleep.- You regularly wake up several times and then have trouble falling back to sleep, or you wake up too early in the morning.- You often feel sleepy during the day, take frequent naps, or fall asleep at the wrong times during the day.- Your bed partner says that when you sleep, you snore loudly, snort, gasp, make choking sounds, or stop breathing for short periods.- You have creeping or tingling sensations in your legs or arms that are relieved by moving or massaging them, especially in the evening and when trying to fall asleep.- Your bed partner notices that your legs or arms jerk often during sleep.- You have vivid, dreamlike experiences while falling asleep or dozing.- You have episodes of sudden muscle weakness triggered by strong emotions.- You feel as though you cannot move or speak for a brief time when you first wake up.
-
-## How are sleep disorders diagnosed?
-
-To diagnose a sleep disorder, your health care provider will review your medical and sleep history and do a physical exam. You may also have a sleep study (polysomnogram). Most sleep studies  monitor and record data about your body during a full night of sleep. The data includes:
-
-- Brain wave activity- Eye movements- Breathing rate- Blood pressure- Heart rate and electrical activity in the heart and other muscles
-
-Other types of sleep studies may check how quickly you fall asleep during daytime naps or how well you can stay awake during the day.
-
-## What are the treatments for sleep disorders?
-
-Treatments for sleep disorders depend on which disorder you have. They may include:
-
-- Practicing good sleep habits and other lifestyle changes, such as eating a healthy diet and getting regular exercise- Reducing anxiety about sleep with cognitive behavioral therapy or relaxation techniques- Using a CPAP (continuous positive airway pressure) machine for sleep apnea- Using bright light therapy (in the morning)- Taking sleep aid medicines, or natural products such as melatonin
-
-Always check with your provider before taking any medicine or supplement. Most sleep aid medicines are generally for short-term use.
+## Additional Safety and Precautions
+- Avoid taking long afternoon naps, as they can interfere with your ability to fall asleep at night. Limit naps to 20-30 minutes.
+- Consult a doctor if you experience chronic insomnia, loud snoring, choking/gasping during sleep, or persistent daytime fatigue.

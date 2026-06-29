@@ -1,15 +1,36 @@
-# Urinary Tract Infections
+# Urinary Tract Infection
 
 **Source:** [MedlinePlus](https://medlineplus.gov/urinarytractinfections.html)
 
-The urinary system is the body's drainage system for removing wastes and extra water. It includes two kidneys, two ureters, a bladder, and a urethra. Urinary tract infections (UTIs) are the second most common type of infection in the body.
+## Overview
+A Urinary Tract Infection (UTI) is an infection in any part of the urinary system (kidneys, ureters, bladder, or urethra). Most infections occur in the lower urinary tract (the bladder and urethra).
 
-## You may have a UTI if you notice
+## Symptoms
+- A strong, persistent urge to urinate
+- A burning or stinging sensation when urinating (dysuria)
+- Passing frequent, small amounts of urine
+- Cloudy, dark, or strong-smelling urine
+- Pink, red, or cola-colored urine (hematuria, indicating blood in urine)
+- Pelvic pain in women (especially in the center of the pelvis and around the pubic bone)
+- Fever, chills, and lower back/flank pain (if infection spreads to kidneys)
 
-- Pain or burning when you urinate- Fever, tiredness, or shakiness- An urge to urinate often- Pressure in your lower belly - Urine that smells bad or looks cloudy or reddish- Pain in your back or side below the ribs
+## Causes and Transmission
+- Bacteria entering the urinary tract through the urethra and multiplying in the bladder, most commonly Escherichia coli (E. coli) from the GI tract.
+- Risk factors include female anatomy (shorter urethra), sexual activity, certain types of birth control (diaphragms, spermicides), menopause, and urinary tract blockages.
+- Non-contagious condition.
 
-People of any age or sex can get UTIs. But about four times as many women get UTIs as men. You're also at higher risk if you have diabetes, need a tube to drain your bladder, or have a spinal cord injury.
+## Treatment and Management
+- Prescription antibiotics are the standard, effective treatment (e.g., nitrofurantoin, sulfamethoxazole-trimethoprim).
+- Urinary analgesics (like phenazopyridine) to relieve localized burning and pain.
+- Increased water intake to flush out bacteria.
 
-If you think you have a UTI it is important to see your doctor. Your doctor can tell if you have a UTI with a urine test.  Treatment is with antibiotics.
+## Possible Risks and Complications
+- Recurrent infections, particularly in women.
+- Permanent kidney damage (chronic kidney disease) or kidney infection (pyelonephritis) if left untreated.
+- Sepsis (systemic inflammatory response), which can be life-threatening, particularly in elderly or immunocompromised patients.
 
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Prevention
+- Drink plenty of water to help flush out the urinary tract.
+- Wipe from front to back after urinating or bowel movements to prevent bacteria from spreading to the urethra.
+- Urinate shortly after sexual intercourse.
+- Avoid irritating feminine products (bubble baths, deodorant sprays) in the genital area.

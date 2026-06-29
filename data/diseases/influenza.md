@@ -1,55 +1,36 @@
-# Flu
+# Influenza
 
 **Source:** [MedlinePlus](https://medlineplus.gov/flu.html)
 
-## What is the flu?
+## Overview
+Influenza (commonly known as the 'flu') is a highly contagious viral infection of the respiratory tract (nose, throat, and lungs). It is distinct from the common cold and stomach flu, and can cause severe illness or complications in high-risk individuals.
 
-The flu, also called influenza, is a respiratory infection caused by viruses. Each year, millions of Americans get sick with the flu. Sometimes it causes mild illness. But it can also be serious or even deadly, especially for people over 65, newborn babies, and people with certain chronic illnesses.
+## Symptoms
+- Sudden onset of high fever and shaking chills
+- Severe muscle aches, joint pain, and body aches
+- Extreme fatigue and weakness
+- Headache
+- Dry cough, sore throat, and nasal congestion
+- Vomiting and diarrhea (more common in children than adults)
 
-## What causes the flu?
+## Causes and Transmission
+- Infection with Influenza viruses (predominantly Influenza A and B strains).
+- Highly contagious. Spreads through airborne respiratory droplets when an infected person coughs, sneezes, or talks, or by touching contaminated surfaces.
 
-The flu is caused by flu viruses that spread from person to person. When someone with the flu coughs, sneezes, or talks, they spray tiny droplets. These droplets can land in the mouths or noses of people who are nearby. Less often, a person may get flu by touching a surface or object that has flu virus on it and then touching their own mouth, nose, or possibly their eyes.
+## Treatment and Management
+- Rest, isolation, and drinking plenty of fluids.
+- Over-the-counter fever reducers and pain relievers (ibuprofen or acetaminophen) to manage muscle aches.
+- Prescription antiviral medications (such as oseltamivir / Tamiflu) to shorten the illness and reduce complications, most effective when started within 48 hours of symptom onset.
+- Antibiotics are completely ineffective against influenza unless a secondary bacterial infection develops.
 
-## What are the symptoms of the flu?
+## Possible Risks and Complications
+- Secondary bacterial pneumonia or primary viral pneumonia, which can be fatal.
+- Acute bronchitis, sinus infections, and middle ear infections.
+- Myocarditis (heart inflammation) or encephalitis (brain inflammation).
+- Worsening of chronic medical conditions (such as asthma, COPD, or congestive heart failure).
 
-## Symptoms of the flu come on suddenly and may include
-
-- Fever or feeling feverish/chills- Cough- Sore throat- Runny or stuffy nose- Muscle or body aches- Headaches- Fatigue (tiredness)
-
-Some people may also have vomiting and diarrhea. This is more common in children.
-
-Sometimes people have trouble figuring out whether they have a cold or the flu. There are differences between them:
-
-Signs and SymptomsColdFluStart of symptomsSlowlySuddenlyFeverRarelyUsuallyAchesSometimes (slight)UsuallyFatigue, weaknessSometimesUsuallyHeadacheRarelyCommonStuffy nose, sneezing, or sore throatCommonSometimes
-
-Sometimes people say that they have a "flu" when they really have something else. For example, "stomach flu" isn't the flu; it's gastroenteritis.
-
-## What other problems can the flu cause?
-
-Some people who get the flu will develop complications. Some of these complications can be serious or even life-threatening. They include:
-
-- Bronchitis- Ear infection- Sinus infection- Pneumonia- Inflammation of the heart (myocarditis), brain (encephalitis), or muscle tissues (myositis, rhabdomyolysis)
-
-The flu also can make chronic health problems worse. For example, people with asthma may have asthma attacks while they have flu.
-
-## Certain people are more likely to have complications from the flu, including
-
-- Adults 65 and older- Pregnant women- Children younger than 5- People with certain chronic health conditions, such as asthma, diabetes, and heart disease
-
-## How is the flu diagnosed?
-
-To diagnose the flu, health care providers will first do a medical history and ask about your symptoms. There are several tests for the flu. For the tests, your provider will swipe the inside of your nose or the back of your throat with a swab. Then the swab will be tested for the flu virus.
-
-Some tests are quick and give results in 15-20 minutes. But these tests are not as accurate as other flu tests. These other tests can give you the results in one hour or several hours.
-
-## What are the treatments for the flu?
-
-Most people with the flu recover on their own without medical care. People with mild cases of the flu should stay home and avoid contact with others, except to get medical care.
-
-But if you have symptoms of flu and are in a high risk group or are very sick or worried about your illness, contact your health care provider. You might need antiviral medicines to treat your flu. Antiviral medicines can make the illness milder and shorten the time you are sick. They also can prevent serious flu complications. They usually work best when you start taking them within 2 days of getting sick.
-
-## Can the flu be prevented?
-
-The best way to prevent the flu is to get a flu vaccine every year. But it's also important to have good health habits like covering your cough and washing your hands often. This can help stop the spread of germs and prevent the flu.
-
-Centers for Disease Control and Prevention
+## Prevention
+- Receive an annual influenza vaccine.
+- Practice frequent handwashing with soap and water.
+- Avoid close contact with individuals who are sick.
+- Cover coughs and sneezes, and stay home if you develop flu symptoms.

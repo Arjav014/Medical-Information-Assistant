@@ -1,15 +1,32 @@
-# Acute Bronchitis
+# Bronchitis
 
 **Source:** [MedlinePlus](https://medlineplus.gov/acutebronchitis.html)
 
-Bronchitis is an inflammation of the bronchial tubes, the airways that carry air to your lungs. It causes a cough that often brings up mucus. It can also cause shortness of breath, wheezing, a low fever, and chest tightness. There are two main types of bronchitis: acute and chronic.
+## Overview
+Bronchitis is the inflammation of the mucous membranes lining the bronchial tubes, which carry air to and from your lungs. It can be acute (brief, often following a viral cold/flu) or chronic (long-term inflammation, a type of Chronic Obstructive Pulmonary Disease / COPD).
 
-Most cases of acute bronchitis get better within several days. But your cough can last for several weeks after the infection is gone.
+## Symptoms
+- Persistent cough that frequently produces clear, white, yellowish, or green mucus (sputum)
+- Fatigue and generalized body aches
+- Shortness of breath or wheezing, especially during exertion
+- Mild fever, chills, and nasal congestion
+- Chest discomfort or soreness from coughing
 
-The same viruses that cause colds and the flu often cause acute bronchitis. These viruses spread through the air when people cough, or though physical contact (for example, on unwashed hands). Being exposed to tobacco smoke, air pollution, dusts, vapors, and fumes can also cause acute bronchitis. Less often, bacteria can also cause acute bronchitis.
+## Causes and Transmission
+- Acute bronchitis: usually caused by respiratory viruses (same viruses that cause colds and influenza). Highly contagious, spreading via respiratory droplets.
+- Chronic bronchitis: primarily caused by long-term cigarette smoking, or prolonged exposure to secondhand smoke, air pollution, dust, or toxic fumes. Non-contagious.
 
-To diagnose acute bronchitis, your health care provider will ask about your symptoms and listen to your breathing. You may also have other tests.
+## Treatment and Management
+- For acute bronchitis: rest, drink plenty of fluids, use humidifiers, and take over-the-counter cough suppressants or pain/fever reducers. Antibiotics are not useful as acute cases are viral.
+- For chronic bronchitis: smoking cessation, bronchodilators, inhaled corticosteroids, oxygen therapy, and pulmonary rehabilitation.
+- Avoidance of lung irritants.
 
-Treatments include rest, fluids, and aspirin (for adults) or acetaminophen to treat fever. A humidifier or steam can also help. You may need inhaled medicine to open your airways if you are wheezing. Antibiotics won't help if the cause is viral. You may get antibiotics if the cause is bacterial.
+## Possible Risks and Complications
+- Progression to pneumonia (especially in older adults, young children, or those with compromised lung function).
+- Development of chronic lung damage or respiratory failure in chronic bronchitis.
+- Worsening of pre-existing asthma or COPD.
 
-NIH: National Heart, Lung, and Blood Institute
+## Prevention
+- Avoid smoking and exposure to secondhand tobacco smoke.
+- Wash hands frequently and use hand sanitizer to prevent viral transmission.
+- Get an annual flu vaccine and pneumococcal vaccine if eligible.

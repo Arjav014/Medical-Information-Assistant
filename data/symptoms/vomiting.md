@@ -1,31 +1,35 @@
-# Nausea and Vomiting
+# Vomiting
 
 **Source:** [MedlinePlus](https://medlineplus.gov/nauseaandvomiting.html)
 
-## What are nausea and vomiting?
+## Overview
+Vomiting is the forceful ejection of stomach contents through the mouth. It is a symptom of an underlying issue rather than a disease itself. Vomiting can be a protective reflex to eliminate toxins or a response to gastrointestinal irritation.
 
-Nausea is when you feel sick to your stomach, as if you are going to throw up. Vomiting is when you throw up.
+## Common Causes
+- Gastroenteritis (stomach flu) or food poisoning from contaminated food
+- Pregnancy (morning sickness), common in the early stages
+- Motion sickness, vertigo, or inner ear imbalance
+- Viral or bacterial infections elsewhere in the body
+- Concussion, head injury, or increased intracranial pressure
+- Side effects of medications, chemotherapy, or excessive alcohol consumption
+- Gastrointestinal blockages or inflammation (e.g., gallbladder, pancreas)
 
-## What causes nausea and vomiting?
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Vomiting blood, or material that looks like dark coffee grounds
+- Vomiting accompanied by a stiff neck, severe headache, confusion, or lethargy
+- Severe, sudden, or worsening abdominal pain
+- Signs of severe dehydration (dry mouth, extreme thirst, confusion, little or no urination, dark urine)
+- Vomiting that is persistent and prevents you from keeping any fluids down for more than 12-24 hours
+- Vomiting yellow-green fluid (bile)
 
-## Nausea and vomiting can be symptoms of many different conditions, including
+## When to Contact a Medical Professional
+- Vomiting that lasts for more than 24-48 hours in adults (or 12-24 hours in children)
+- Vomiting accompanied by a high fever
+- Frequent, recurring episodes of vomiting without an obvious cause
 
-- Morning sickness during pregnancy- Gastroenteritis (infection of your intestines) and other infections- Migraines- Motion sickness- Food poisoning- Medicines, including those for cancer chemotherapy- GERD (reflux) and ulcers- Intestinal obstruction
-
-## When do I need to see a health care provider for nausea and vomiting?
-
-Nausea and vomiting are common. They are usually not serious. However, you should contact your health care provider immediately if you have:
-
-- A reason to think that your vomiting is from poisoning- Vomited for longer than 24 hours- Blood in the vomit- Severe abdominal pain- Severe headache and stiff neck- Signs of dehydration, such as dry mouth, infrequent urination or dark urine
-
-## How is the cause of nausea and vomiting diagnosed?
-
-Your health care provider will take your medical history, ask about your symptoms and do a physical exam. The provider will look for signs of dehydration. You may have some tests, including blood and urine tests. Women may also have a pregnancy test.
-
-## What are the treatments for nausea and vomiting?
-
-Treatments for nausea and vomiting depend on the cause. You may get treatment for the underlying problem. There are some medicines that can treatment nausea and vomiting. For severe cases of vomiting, you may need extra fluids through an IV (intravenous).
-
-## There are things that you can do to feel better
-
-- Get enough fluids, to avoid dehydration. If you are having trouble keeping liquids down, drink small amounts of clear liquids often.- Eat bland foods; stay away from spicy, fatty, or salty foods- Eat smaller meals more often- Avoid strong smells, since they can sometimes trigger nausea and vomiting- If you are pregnant and have morning sickness, eat crackers before you get out of bed in the morning
+## Self-Care and Home Remedies
+- Avoid eating solid foods for a few hours after vomiting.
+- Sip small amounts of clear fluids (water, clear broths, diluted sports drinks, or oral rehydration solutions) frequently.
+- Do not drink large quantities of liquid at once, as this can trigger the vomiting reflex again.
+- Gradually reintroduce bland foods (like crackers, toast, plain rice) once you have kept fluids down for several hours.
+- Rest and avoid sudden movements.

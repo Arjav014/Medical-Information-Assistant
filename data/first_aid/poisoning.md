@@ -1,9 +1,25 @@
-# Poisoning
+# Poisoning First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/poisoning.html)
 
-A poison is any substance that is harmful to your body. You might swallow it, inhale it, inject it, or absorb it through your skin. Any substance can be poisonous if too much is taken. Poisons can include:
+## Overview
+Poisoning occurs when a harmful substance is swallowed, inhaled, absorbed through the skin, or splashed into the eyes. Immediate action and calling Poison Control are critical.
 
-- Prescription or over-the-counter medicines taken in doses that are too high- Overdoses of illegal drugs- Carbon monoxide from gas appliances- Household products, such as laundry powder or furniture polish - Pesticides- Indoor or outdoor plants - Metals such as lead and mercury
+## Immediate Action Steps (First Aid)
+- **Assess the person's state:** If they are unconscious, struggling to breathe, or having seizures, call 911 immediately.
+- If they are stable: Call the Poison Control Help Line at **1-800-222-1222** (in the U.S.) for expert advice.
+- For swallowed poisons: Do not give anything to drink or eat unless instructed by Poison Control.
+- For inhaled poisons: Move the person into fresh air immediately.
+- For skin exposure: Remove contaminated clothing and rinse the skin with running water for 15-20 minutes.
+- For eye exposure: Flush the eye gently with lukewarm water for 15-20 minutes.
+- Keep the poison container or product label to help identify the substance for the experts.
 
-The effects of poisoning range from short-term illness to brain damage, coma, and death. To prevent poisoning it is important to use and store products exactly as their labels say. Keep dangerous products where children can't get to them. Treatment for poisoning depends on the type of poison. If you suspect someone has been poisoned, call your local poison control center at 1-800-222-1222 right away.
+## What NOT to Do
+- Do not induce vomiting unless specifically instructed to do so by Poison Control or a medical professional, as corrosive poisons can cause further damage to the esophagus.
+- Do not give syrup of ipecac.
+
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- Call 911 immediately if the person is unresponsive, has trouble breathing, has chest pain, or is seizing.
+
+## When to Contact a Doctor
+- Always follow the guidance of Poison Control or your doctor after exposure to a toxic substance.

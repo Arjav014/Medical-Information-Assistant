@@ -2,12 +2,33 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/malaria.html)
 
-Malaria is a serious disease caused by a parasite. You get it when an infected mosquito bites you. Malaria is a major cause of death worldwide, but it is almost wiped out in the United States. The disease is mostly a problem in developing countries with warm climates. If you travel to these countries, you are at risk. There are four different types of malaria caused by four related parasites. The most deadly type occurs in Africa south of the Sahara Desert.
+## Overview
+Malaria is a life-threatening, mosquito-borne blood disease caused by Plasmodium parasites. It is common in tropical and subtropical regions and is characterized by acute, cyclical febrile episodes.
 
-Malaria symptoms include chills, flu-like symptoms, fever, vomiting, diarrhea, and jaundice. A blood test can diagnose it. It can be life-threatening. However, you can treat malaria with drugs. The type of drug depends on which kind of malaria you have and where you were infected.
+## Symptoms
+- Cyclical attacks: starting with shivering and chills, followed by a high fever, and ending with sweating and exhaustion
+- Severe headache and muscle aches
+- Fatigue, nausea, vomiting, and diarrhea
+- Anemia (due to destruction of red blood cells)
+- Jaundice (yellowing of the skin and eyes)
 
-## Malaria can be prevented. When traveling to areas where malaria is found
+## Causes and Transmission
+- Infection with Plasmodium parasites (P. falciparum is the most dangerous species).
+- Transmitted to humans through the bites of infected female Anopheles mosquitoes. Non-contagious from person to person.
 
-- See your doctor for medicines that protect you - Wear insect repellent with DEET - Cover up- Sleep under mosquito netting
+## Treatment and Management
+- Prescription antimalarial medications (such as Artemisinin-based Combination Therapies / ACTs, chloroquine, or atovaquone-proguanil).
+- Hospitalization and intravenous antimalarials for severe cases.
+- Supportive care: hydration and monitoring blood glucose and red blood cell counts.
 
-Centers for Disease Control and Prevention
+## Possible Risks and Complications
+- Cerebral malaria: swelling of the brain, seizures, coma, and permanent neurological damage.
+- Severe anemia due to destruction of red blood cells.
+- Acute Respiratory Distress Syndrome (ARDS).
+- Organ failure: acute kidney failure, liver failure, or spleen rupture.
+- Death, particularly in children and pregnant women, if not treated promptly.
+
+## Prevention
+- Take preventive antimalarial prescription drugs (prophylaxis) when traveling to malaria-endemic regions.
+- Prevent mosquito bites: use DEET insect repellent, sleep under insecticide-treated bed nets, and wear long clothing.
+- Control mosquito populations by eliminating standing water and using indoor residual spraying.

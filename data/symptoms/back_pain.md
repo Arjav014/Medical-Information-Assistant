@@ -2,13 +2,34 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/backpain.html)
 
-If you've ever groaned, "Oh, my aching back!", you are not alone. Back pain is one of the most common medical problems, affecting 8 out of 10 people at some point during their lives. Back pain can range from a dull, constant ache to a sudden, sharp pain.
-Acute back pain comes on suddenly and usually lasts from a few days to a few weeks. Back pain is called chronic if it lasts for more than three months.
+## Overview
+Back pain is one of the most common medical problems, affecting most people at some point in their lives. It can range from a dull, constant ache to a sudden, sharp sensation. Back pain can be acute (lasting a few days to a few weeks) or chronic (lasting for more than three months).
 
-Most back pain goes away on its own, though it may take awhile. Taking over-the-counter pain relievers and resting can help. However, staying in bed for more than 1 or 2 days can make it worse.
+## Common Causes
+- Muscle or ligament strain from improper lifting or sudden movements
+- Bulging, herniated, or ruptured intervertebral discs
+- Arthritis, particularly osteoarthritis affecting the spine
+- Skeletal irregularities such as scoliosis (curvature of the spine)
+- Osteoporosis, which can lead to painful compression fractures of the vertebrae
+- Poor posture, obesity, or prolonged sitting
 
-If your back pain is severe or doesn't improve after three days, you should call your health care provider.  You should also get medical attention if you have back pain following an injury.
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Back pain accompanied by fever, chills, or unexplained weight loss
+- Sudden numbness or tingling in the groin, buttocks, or inner thighs (saddle anesthesia)
+- New or worsening loss of bowel or bladder control
+- Severe pain that radiates down one or both legs below the knee (sciatica) with associated leg weakness
+- Back pain that occurs after a high-impact fall, motor vehicle accident, or major physical trauma
+- Constant, severe back pain that worsens when lying flat or wakes you up from sleep
 
-Treatment for back pain depends on what kind of pain you have, and what is causing it. It may include hot or cold packs, exercise, medicines, injections, complementary treatments, and sometimes surgery.
+## When to Contact a Medical Professional
+- Back pain that does not show improvement after a few weeks of rest and self-care
+- Severe pain that is not relieved by rest or over-the-counter pain medications
+- Pain accompanied by swelling, redness, or warmth on the back
+- Pain that spreads down one or both legs, even without muscle weakness
 
-NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases
+## Self-Care and Home Remedies
+- Stay active with gentle movement; avoid bed rest for more than a day or two, as inactivity can stiffen muscles.
+- Apply cold packs or ice to the painful area for 15-20 minutes at a time during the first 48 hours to reduce inflammation.
+- Switch to moist heat (such as a warm bath or heating pad) after the first 48 hours to relax tight muscles.
+- Maintain good posture when sitting, standing, and lifting.
+- Use over-the-counter pain relievers like ibuprofen or acetaminophen if safe for you to take.

@@ -2,8 +2,34 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/cough.html)
 
-Coughing is a reflex that keeps your throat and airways clear.  Although it can be annoying, coughing helps your body heal or protect itself. Coughs can be either acute or chronic.  Acute coughs begin suddenly and usually last no more than 2 to 3 weeks.  Acute coughs are the kind you most often get with a cold, flu, or acute bronchitis.  Chronic coughs last longer than 2 to 3 weeks.  Causes of chronic cough include:
+## Overview
+A cough is a vital protective reflex that helps clear the throat and airways of irritants, excess mucus, or foreign particles. Coughs can be acute (beginning suddenly and lasting up to 3 weeks, commonly due to cold or flu) or chronic (lasting longer than 3 to 8 weeks).
 
-- Chronic bronchitis- Asthma- Allergies- COPD (chronic obstructive pulmonary disease)- GERD (gastroesophageal reflux disease) - Smoking- Throat disorders, such as croup in young children- Some medicines
+## Common Causes
+- Viral respiratory infections (colds, influenza, bronchitis, COVID-19)
+- Post-nasal drip (excess mucus dripping down the throat from allergies or sinus infection)
+- Asthma or reactive airway disease
+- Gastroesophageal reflux disease (GERD)
+- Exposure to tobacco smoke, air pollution, or chemical irritants
+- Side effects of certain blood pressure medications, particularly ACE inhibitors
 
-Water can help ease your cough - whether you drink it or add it to the air with a steamy shower or vaporizer. If you have a cold or the flu, antihistamines may work better than non-prescription cough medicines.   Children under four should not have cough medicine.  For children over four, use caution and read labels carefully.
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Coughing up blood or pink-tinged sputum
+- Shortness of breath, wheezing, or difficulty breathing
+- Chest pain, pressure, or a rapid heart rate
+- High fever, chills, or night sweats
+- Swelling in the legs, feet, or ankles
+- Any cough in an infant under 4 months old, or a barking cough in children
+
+## When to Contact a Medical Professional
+- A cough that lasts longer than three weeks without improvement
+- Cough that progressively worsens or changes in character
+- Cough accompanied by unexplained weight loss or hoarseness
+- Frequent coughing episodes that disrupt sleep or daily activities
+
+## Self-Care and Home Remedies
+- Stay well-hydrated by drinking water, warm tea, or clear broths.
+- Use a cool-mist humidifier in your room or take a steamy shower to help loosen mucus.
+- Suck on throat lozenges or hard candies to soothe throat tickles (do not give to children under 4).
+- Use honey (1-2 teaspoons) to ease a cough (never give honey to infants under 1 year old).
+- Avoid exposure to tobacco smoke, dust, and other chemical irritants.

@@ -1,18 +1,30 @@
-# Seizures
+# Seizures First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/seizures.html)
 
-Seizures are symptoms of a brain problem. They happen because of sudden, abnormal
-electrical activity in the brain. When people think of seizures, they often think of convulsions in which a person's body
-shakes rapidly and uncontrollably. Not all seizures cause convulsions. There are many types
-of seizures and some have mild symptoms. Seizures fall into two main groups. Focal
-seizures, also called partial seizures, happen in just one part of the brain. Generalized
-seizures are a result of abnormal activity on both sides of the brain.
+## Overview
+A seizure is a sudden, uncontrolled electrical disturbance in the brain. During a convulsive (grand mal) seizure, first aid focuses on keeping the person safe from physical injury and keeping their airway clear.
 
-Most seizures last from 30 seconds to 2 minutes and do not cause lasting harm. However,
-it is a medical emergency if seizures last longer than 5 minutes or if a person has many
-seizures and does not wake up between them. Seizures can have many causes, including
-medicines, high fevers, head injuries and certain diseases.  People who have recurring
-seizures due to a brain disorder have epilepsy.
+## Immediate Action Steps (First Aid)
+- Keep calm and time the seizure (start to finish).
+- Gently lower the person to the floor or ground if they are standing or falling.
+- Clear the surrounding area of sharp, hard, or hot objects that could cause injury.
+- Place a soft, flat object (like a folded jacket or small pillow) under their head to cushion it.
+- Loosen tight clothing around their neck (ties, collars).
+- Gently turn the person onto their side (recovery position) as the seizure ends or if they are drooling, to keep their airway open.
+- Stay with the person until the seizure ends naturally and they are fully awake and alert. Speak reassuringly.
 
-NIH: National Institute of Neurological Disorders and Stroke
+## What NOT to Do
+- Do not hold the person down or try to restrain their movements, which can cause muscle tears or bone fractures.
+- Do not put anything in the person's mouth (no fingers, spoons, or wooden sticks). They will not swallow their tongue, and inserting objects can damage teeth or block the airway.
+- Do not give them water or food until they are completely alert and conscious.
+
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The seizure lasts longer than 5 minutes.
+- The person has a second seizure shortly after the first one ends.
+- The person does not wake up or start breathing normally after the seizure stops.
+- The seizure occurs in a pregnant woman, someone with diabetes, or someone who is injured.
+- This is the person's first known seizure.
+
+## When to Contact a Doctor
+- If you have diagnosed epilepsy, report any changes in your seizure patterns to your neurologist.

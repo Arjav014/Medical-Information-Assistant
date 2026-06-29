@@ -1,11 +1,28 @@
-# Sprains and Strains
+# Strains First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/sprainsandstrains.html)
 
-A sprain is a stretched or torn ligament. Ligaments are tissues that connect bones at a joint. Falling, twisting, or getting hit can all cause a sprain. Ankle and wrist sprains are common. Symptoms include pain, swelling, bruising, and being unable to move your joint. You might feel a pop or tear when the injury happens.
+## Overview
+A strain is a stretch or tear of a muscle or tendon (the fibrous cord of tissue that connects muscle to bone). Strains commonly affect the back, hamstrings, or shoulders, and are often referred to as 'pulled muscles'.
 
-A strain is a stretched or torn muscle or tendon. Tendons are tissues that connect muscle to bone. Twisting or pulling these tissues can cause a strain. Strains can happen suddenly or develop over time. Back and hamstring muscle strains are common. Many people get strains playing sports. Symptoms include pain, muscle spasms, swelling, and trouble moving the muscle.
+## Immediate Action Steps (First Aid)
+- Follow the **PRICE** protocol:
+-   - **Protect:** Protect the injured muscle from further strain.
+-   - **Rest:** Give the muscle time to heal; avoid the activity that caused the strain.
+-   - **Ice:** Apply an ice pack wrapped in a towel for 15-20 minutes, several times a day, during the first 48 hours to reduce inflammation.
+-   - **Compress:** Use an elastic bandage to compress the area gently and reduce swelling.
+-   - **Elevate:** Elevate the injured limb if possible.
+- After the first 48 hours, you can switch from ice to moist heat (warm baths, heating pads) to help relax and soothe the muscle.
+- Take OTC pain relievers (acetaminophen or ibuprofen) if appropriate.
 
-At first, treatment of both sprains and strains usually involves resting the injured area, icing it, wearing a bandage or device that compresses the area, and medicines. Later treatment might include exercise and physical therapy.
+## What NOT to Do
+- Do not return to intense exercise or heavy lifting until the muscle has fully healed, which can lead to a recurrent or more severe muscle tear.
+- Do not apply heat in the first 48 hours.
 
-NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The injury is accompanied by severe swelling, deformity, or severe pain.
+- The muscle is completely ruptured (unable to move the limb or joint at all).
+
+## When to Contact a Doctor
+- If the strain does not improve after a week of self-care.
+- If the muscle pain is chronic or recurring.

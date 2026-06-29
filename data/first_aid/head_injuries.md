@@ -1,17 +1,29 @@
-# Head Injuries
+# Head Injuries First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/headinjuries.html)
 
-Chances are you've bumped your head before.  Often, the injury is minor because your skull is hard and it protects your brain.  But other head injuries can be more severe, such as a skull fracture, concussion, or traumatic brain injury.
+## Overview
+Head injuries range from minor bumps on the scalp to severe traumatic brain injuries (concussions, skull fractures, or internal bleeding). All head injuries must be monitored closely for neurological changes.
 
-Head injuries can be open or closed.  A closed injury does not break through the skull.  With an open, or penetrating, injury, an object pierces the skull and enters the brain.  Closed injuries are not always less severe than open injuries.
+## Immediate Action Steps (First Aid)
+- Call 911 immediately if the injury is severe or if the person is unresponsive.
+- Keep the person still. If you suspect a neck or spinal injury (due to the mechanism of injury), do not move the person unless they are in immediate danger.
+- Control minor bleeding by applying direct pressure with a clean cloth (unless you suspect a skull fracture, in which case apply pressure around the wound, not directly on it).
+- If the person is conscious, have them rest quietly. Keep their head and shoulders slightly elevated.
+- Monitor their breathing, alertness, and pupil size.
 
-Some common causes of head injuries are falls, motor vehicle accidents, violence, and sports injuries.
+## What NOT to Do
+- Do not move the person's head or neck if they are unconscious or have neck pain.
+- Do not remove a helmet if you suspect a neck injury, unless you are trained and it is blocking their airway.
+- Do not let the person return to physical activity or sports until cleared by a doctor.
 
-It is important to know the warning signs of a moderate or severe head injury.  Get help immediately if the injured person has:
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- Loss of consciousness (even briefly).
+- Confusion, memory loss, slurred speech, or difficulty waking up.
+- Repeated vomiting.
+- A severe headache that worsens, or neck pain.
+- Fluid (clear or bloody) draining from the nose or ears.
+- Seizures, unequal pupil sizes, or weakness in limbs.
 
-- A headache that gets worse or does not go away- Repeated vomiting or nausea- Convulsions or seizures- An inability to wake up- Dilated (enlarged) pupil in one or both eyes- Slurred speech- Weakness or numbness in the arms or legs- Loss of coordination- Increased confusion, restlessness, or agitation
-
-Doctors use a neurologic exam and imaging tests to make a diagnosis. Treatment depends on the type of injury and how severe it is.
-
-NIH: National Institute of Neurological Disorders and Stroke
+## When to Contact a Doctor
+- For any head injury followed by mild symptoms like dizziness, mild headache, or difficulty concentrating (signs of concussion).

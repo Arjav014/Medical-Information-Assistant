@@ -1,17 +1,36 @@
-# Phobias
+# Anxiety Disorder
 
-**Source:** [MedlinePlus](https://medlineplus.gov/phobias.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/anxiety.html)
 
-A phobia is a type of anxiety disorder.  It is a strong, irrational fear of something that poses little or no real danger.
+## Overview
+Anxiety disorders involve excessive, persistent, and unrealistic worry, fear, or anxiety about everyday situations. Unlike temporary anxiety felt before a major event, anxiety disorders are chronic, interfere with daily activities, and are not easily controlled.
 
-There are many specific phobias. Acrophobia is a fear of heights. Agoraphobia is a fear of public places, and claustrophobia is a fear of closed-in places. If you become anxious and extremely self-conscious in everyday social situations, you could have a social phobia. Other common phobias involve tunnels, highway driving, water, flying, animals and blood.
+## Symptoms
+- Persistent, uncontrollable worry or apprehension
+- Restlessness, nervousness, or feeling keyed up or on edge
+- Physical fatigue and muscle tension (especially in neck and shoulders)
+- Difficulty concentrating, mind going blank, or irritability
+- Sleep disturbances (difficulty falling or staying asleep)
+- Panic attacks: sudden episodes of intense fear with heart palpitations, sweating, trembling, shortness of breath, choking sensations, or chest pain
 
-People with phobias try to avoid what they are afraid of. If they cannot, they may experience:
+## Causes and Transmission
+- An interaction of genetics, brain chemistry (neurotransmitter imbalances), environmental stressors, personality factors, and trauma.
+- Medical conditions (e.g., thyroid problems, heart disease) can sometimes trigger anxiety.
+- Non-contagious condition.
 
-- Panic and fear- Rapid heartbeat- Shortness of breath- Trembling- A strong desire to get away
+## Treatment and Management
+- Psychotherapy: Cognitive Behavioral Therapy (CBT) is highly effective for identifying and changing negative thought patterns.
+- Medications: selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), or beta-blockers to manage physical symptoms.
+- Short-term usage of anti-anxiety medications (benzodiazepines) under strict medical supervision.
+- Lifestyle modifications: regular exercise, sleep hygiene, and stress-reduction programs.
 
-Phobias usually start in children or teens, and continue into adulthood. The causes of specific phobias are not known, but they sometimes run in families.
+## Possible Risks and Complications
+- Clinical depression or co-occurring mental health disorders.
+- Substance abuse (using alcohol or drugs to self-medicate).
+- Chronic physical conditions: high blood pressure, chronic pain, and gastrointestinal issues (like IBS).
+- Social isolation and impairment in school, work, or relationships.
 
-Treatment helps most people with phobias. Options include medicines, therapy or both.
-
-NIH: National Institute of Mental Health
+## Prevention
+- Seek early treatment at the first sign of persistent, unmanageable worry.
+- Avoid or limit stimulants: caffeine, nicotine, and over-the-counter decongestants.
+- Stay physically active and maintain a supportive social network.

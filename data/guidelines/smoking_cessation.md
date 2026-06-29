@@ -1,35 +1,30 @@
-# Quitting Smoking
+# Smoking Cessation Guidelines
 
 **Source:** [MedlinePlus](https://medlineplus.gov/quittingsmoking.html)
 
-## What are the health risks of smoking tobacco?
+## Overview
+Smoking cessation guidelines provide evidence-based methods and resources to help individuals quit tobacco use and overcome nicotine addiction. Quitting smoking is one of the most impactful choices you can make for your health, regardless of how long you have smoked.
 
-Quitting smoking is important for your health. Besides being the leading cause of cancer in the United States, smoking tobacco harms most organs of your body and causes many other health problems.
+## Key Recommendations
+- Identify your personal smoking triggers (like stress, social gatherings, or coffee) and create a plan to avoid or manage them.
+- Consider using FDA-approved nicotine replacement therapies (NRTs) such as nicotine patches, gums, or lozenges, or talk to a doctor about prescription non-nicotine medications.
+- Seek behavioral counseling, join support groups, or utilize free resources like quitlines (call 1-800-QUIT-NOW in the U.S.).
+- Practice the '4 D's' when a craving strikes:
+-   - **Delay:** Wait 10 minutes; most cravings fade in this time.
+-   - **Deep breathe:** Inhale and exhale slowly.
+-   - **Drink water:** Sip water slowly.
+-   - **Distract yourself:** Change your environment or start a task.
+- Clean your home, car, and clothes to remove the smell of smoke, and throw away all ashtrays, lighters, and cigarettes.
 
-Tobacco smoke contains many chemicals and can even be harmful even if you don't smoke. Exposure to secondhand smoke can increase the risk of cancer and other diseases. If you're pregnant, it can harm your fetus.
+## Health Benefits
+- Heart rate and blood pressure drop within 20 minutes of quitting.
+- Lung function and circulation begin to improve within weeks.
+- The risk of coronary heart disease is cut in half within 1 year of quitting, and stroke risk decreases significantly.
+- Lowers the risk of lung cancer and other tobacco-related malignancies.
 
-It can be difficult to quit smoking. That's because smoking also causes addiction to nicotine, a stimulant drug in tobacco. Nicotine addiction makes it harder to stop, but quitting smoking can improve the quality and length of your life.
+## Common Obstacles and How to Overcome Them
+- **Nicotine Withdrawal Symptoms:** Experiencing irritability, anxiety, headaches, or weight gain. *How to overcome:* Use NRTs to ease physical cravings, drink water, snack on healthy foods (like celery or carrots), and exercise regularly to manage weight and stress.
+- **Social Triggers:** Being around friends who smoke. *How to overcome:* Ask friends for support and request that they do not smoke around you, or choose smoke-free social environments.
 
-## What are the benefits of quitting smoking?
-
-Tobacco use is the most common preventable cause of death. The more years you smoke and the more cigarettes you smoke each day, the higher your risk. Quitting smoking can help reduce your risk of health problems as well as improve the quality of your life.
-
-## Some initial benefits of quitting include
-
-- Lower heart rate and blood pressure- Less carbon monoxide in the blood (carbon monoxide reduces the blood's ability to carry oxygen)- Better circulation- Less coughing and wheezing- Sense of smell and taste return
-
-In the long term, quitting tobacco can help you live a longer life. Your risk of getting cancer decreases with each year you stay smoke-free.
-
-## How can I quit smoking?
-
-There are many ways to quit smoking. Common methods used to help quit smoking include:
-
-- Counseling with a health care provider about your smoking habits, readiness to quit, and setting a quit date.- Smoking aids such as nicotine replacement products or medicines to help reduce nicotine addiction. These may not be right for you if you are pregnant, breastfeeding, a teenager, or if you have certain medical issues or take certain medicines.- Smoking reduction by slowly reducing the number of cigarettes per day, or stopping smoking altogether, often called "cold turkey."
-
-You may need to try different things, but a mixture of counseling and quit-smoking medicine has been shown to be the best method.
-
-Some people think that switching to e-cigarettes can help to quit smoking, but that has not been proven. These battery-operated smoking devices look like cigarettes but work differently. Using an e-cigarette is called vaping. Researchers still have a lot to learn about the health effects of using e-cigarettes.
-
-When you stop or cut back on smoking, you may have short-term effects such as irritability, anxiety, moodiness, weight gain, or trouble sleeping. These are called withdrawal symptoms. You can work with your provider to help reduce these symptoms and find the best way for you to quit.
-
-NIH: National Cancer Institute
+## Additional Safety and Precautions
+- Consult a doctor before starting nicotine replacement therapies if you are pregnant, nursing, have cardiovascular disease, or take other regular medications.

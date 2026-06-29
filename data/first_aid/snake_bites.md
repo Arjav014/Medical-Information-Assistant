@@ -1,13 +1,28 @@
-# Animal Bites
+# Snake Bites First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/animalbites.html)
 
-Wild animals usually avoid people. They might attack, however, if they feel threatened, are sick, or are protecting their young or territory. Attacks by pets are more common. Animal bites rarely are life-threatening, but if they become infected, you can develop serious medical problems.
+## Overview
+A snakebite can be venomous (e.g., from rattlesnakes, copperheads, cottonmouths, or coral snakes) or non-venomous. All snakebites require immediate medical evaluation, and venomous bites are a critical emergency. First aid focuses on slowing the spread of venom and protecting the patient.
 
-## To prevent animal bites and complications from bites
+## Immediate Action Steps (First Aid)
+- **Call 911 immediately** for any suspected venomous snakebite.
+- Keep the person calm and completely still. Movement speeds up the circulation of venom in the body.
+- Keep the bitten limb at or slightly below the level of the heart.
+- Remove any tight clothing, rings, watches, or jewelry from the bitten limb, as swelling can occur rapidly and cut off circulation.
+- Wash the bite area gently with soap and water if available.
+- Cover the bite with a clean, dry, loose dressing.
+- Try to remember the snake's appearance (color, pattern, shape of head) or take a photo from a safe distance to help doctors identify it.
 
-- Never pet, handle, or feed unknown animals - Leave snakes alone- Watch your children closely around animals- Vaccinate your cats, ferrets, and dogs against rabies- Spay or neuter your dog to make it less aggressive- Get a tetanus booster if you have not had one recently- Wear boots and long pants when you are in areas with venomous snakes
+## What NOT to Do
+- Do not cut the wound or try to suck out the venom (with your mouth or mechanical suction devices).
+- Do not apply a tourniquet or tight constricting band.
+- Do not apply ice or immerse the wound in water.
+- Do not give the person caffeine, alcohol, or pain medications (like aspirin or ibuprofen, which can thin blood).
+- Do not try to capture or kill the snake, which poses a risk of a second bite.
 
-If an animal bites you, clean the wound with soap and water as soon as possible. Get medical attention if necessary.
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- All venomous snakebites are medical emergencies requiring antivenom at a hospital.
 
-Centers for Disease Control and Prevention
+## When to Contact a Doctor
+- For non-venomous snakebites, to clean the wound, evaluate for a tetanus booster, and monitor for infection.

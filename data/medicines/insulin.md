@@ -1,51 +1,24 @@
-# Diabetes Medicines
+# Insulin
 
 **Source:** [MedlinePlus](https://medlineplus.gov/diabetesmedicines.html)
 
-## What is diabetes?
+## Overview
+Insulin is a vital pancreatic hormone that allows the cells in the body to absorb glucose (sugar) from the bloodstream and use it for energy. For individuals with diabetes, prescription injectable insulin serves as a replacement or supplement for the body's natural insulin. It is administered via subcutaneous injections (under the skin) or insulin pumps.
 
-Diabetes is a disease in which your blood glucose, or blood sugar, levels are too high. Glucose comes from the foods you eat. The cells of your body need glucose for energy. A hormone called insulin helps the glucose get into your cells.
+## Uses
+- Essential, life-long management of blood glucose levels in all patients with Type 1 diabetes (where the pancreas produces no insulin)
+- Management of blood glucose levels in patients with Type 2 diabetes when oral medications and lifestyle changes are insufficient
+- Control of blood glucose in gestational diabetes during pregnancy to protect both mother and baby
 
-type 1 diabetestype 2 diabetes
+## Side Effects
+- **Hypoglycemia (low blood sugar)** is the most common and critical side effect, caused by taking too much insulin, skipping meals, or exercising excessively
+- Symptoms of hypoglycemia include shaking, sweating, rapid heartbeat, dizziness, confusion, irritability, hunger, and if untreated, loss of consciousness or seizures
+- Localized reactions at the injection site (redness, swelling, itching, or pain)
+- Lipodystrophy (changes in skin texture or fat distribution at injection sites due to repeated injections in the same spot)
 
-## What are the treatments for diabetes?
-
-Treatments for diabetes can depend on the type. Common treatments include a diabetic meal plan, regular physical activity, and medicines. Some less common treatments are weight loss surgery for either type and an artificial pancreas or pancreatic islet transplantation for some people with type 1 diabetes.
-
-## Who needs diabetes medicines?
-
-People with type 1 diabetes need to take a diabetes medicine called insulin to control their blood sugar.
-
-Some people with type 2 diabetes can control their blood sugar with healthy food choices and physical activity. But for others, a diabetic meal plan and physical activity are not enough. They need to take diabetes medicines.
-
-The kind of medicine you take depends on your type of diabetes, daily schedule, medicine costs, and any other health conditions that you have. Over time, you may need to take more than one diabetes medicine.
-
-## What are the types of medicines for type 1 diabetes?
-
-If you have type 1 diabetes, you must take insulin because your body no longer makes it. There are different types of insulin that start to work at different speeds, and the effects of each last a different length of time. Your health care provider will measure your blood glucose to decide on the type of insulin. You may need to use more than one type.
-
-You will also need to check your blood sugar at home.  Your provider will tell you how often. The results of your blood sugar testing can help you make decisions about food, physical activity, and medicines.
-
-You can take insulin several different ways. The most common are with a needle and syringe, an insulin pen, or an insulin pump. If you use a needle and syringe or a pen, you have to take insulin several times during the day, including with meals. An insulin pump gives you small, steady doses throughout the day. Less common ways to take insulin include inhalers, injection ports, and jet injectors.
-
-In rare cases, taking insulin alone might not be enough to manage your blood sugar. Then you would need to take another diabetes medicine.
-
-## What are the types of medicines for type 2 diabetes?
-
-There are several different medicines for type 2 diabetes. Each works in a different way. Many of them are pills. There are also medicines that you inject under your skin, such as insulin.
-
-Over time, you may need more than one diabetes medicine to manage your blood sugar. You might add another diabetes medicine or switch to a combination medicine.  A combination medicine contains more than one type of diabetes medicine in the same pill. Some people with type 2 diabetes take both pills and injections.
-
-Even if you don't usually take insulin, you may need it at special times, such as during pregnancy or if you are in the hospital.
-
-## What else should I know about taking medicines for diabetes?
-
-Even if you take medicines for diabetes, you still need to eat a healthy diet, stop smoking, take your other medicines, and get regular physical activity. These will help you manage your diabetes.
-
-It is important to make sure that you understand your diabetes treatment plan. Talk to your provider about:
-
-- What your target blood sugar level is- What to do if your blood sugar gets too low or too high- Whether your diabetes medicines will affect other medicines you take- If you will have any side effects from the diabetes medicines
-
-You should not change or stop your diabetes medicines on your own. Talk to your provider first.
-
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Precautions and Warnings
+- **Hypoglycemia Management:** Always carry a fast-acting source of sugar (such as glucose tablets, fruit juice, non-diet soda, or hard candy) to immediately treat symptoms of low blood sugar.
+- Dosage and timing of insulin must be carefully coordinated with carbohydrate intake, meals, and physical exercise. Changes in routine can lead to dangerous blood sugar swings.
+- **Injection Site Rotation:** Rotate injection sites daily (e.g., abdomen, thighs, outer arms) to prevent fat accumulation or tissue damage (lipodystrophy), which can alter insulin absorption.
+- Never share insulin pens, syringes, or cartridges with another person, even if the needle is changed, due to the risk of spreading blood-borne pathogens.
+- Regularly monitor blood glucose levels using a glucometer or continuous glucose monitor (CGM) as directed by your healthcare team.

@@ -1,29 +1,24 @@
-# Pain Relievers
+# Diclofenac
 
-**Source:** [MedlinePlus](https://medlineplus.gov/painrelievers.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/druginfo/meds/a689002.html)
 
-## What are pain relievers?
+## Overview
+Diclofenac is a potent prescription nonsteroidal anti-inflammatory drug (NSAID). It works by blocking the COX enzymes, which reduces the production of prostaglandins that cause pain, swelling, and inflammation in the body. It is available as oral tablets, capsules, topical gels (commonly used for joints), and patches.
 
-Pain relievers are medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains.  There are many different pain medicines, and each has advantages and risks. Some types of pain respond better to certain medicines than others. Each person may also have a slightly different response to a pain reliever.
+## Uses
+- Relief of pain, joint stiffness, and swelling associated with osteoarthritis, rheumatoid arthritis, and ankylosing spondylitis
+- Management of acute musculoskeletal pain, sports injuries, and menstrual cramps (dysmenorrhea)
+- Topical relief of joint pain in superficial joints, such as the knees, hands, or wrists
 
-## What are the types of over-the-counter pain relievers?
+## Side Effects
+- Common side effects include heartburn, stomach pain, nausea, indigestion, diarrhea, constipation, headache, and dizziness
+- Topical gel usage can cause localized skin dryness, itching, or redness at the application site
+- Gastrointestinal bleeding or ulcers (vomiting blood or passing black, tarry stools)
+- Kidney damage (fluid retention, swelling in legs/feet, decreased urination)
+- Liver irritation (indicated by abnormal liver function tests, jaundice, fatigue)
 
-Over-the-counter (OTC) medicines are good for many types of pain. Two types of OTC pain medicines are usually recommended for mild to moderate pain.
-
-- Acetaminophen (Tylenol) is used in many OTC and prescription medicines. It's often considered safer than other pain relievers. Unfortunately, it's common for people to take too much accidentally. Be careful not to take too much each day or use more than one medicine with acetaminophen. Check with your health care provider before taking medicines containing acetaminophen for more than ten days or five days for your child.- Nonsteroidal anti-inflammatory drugs (NSAIDs) include aspirin, naproxen (Aleve), and ibuprofen (Advil, Motrin). These pain relievers are often most effective if you have pain and inflammation (swelling), such as for arthritis or menstrual cramps. If you take more than the recommended amount, NSAIDs may cause nausea, stomach pain, or ulcers.
-
-## What are prescription pain relievers?
-
-If OTC pain relievers don't relieve your pain, your provider may prescribe something stronger. Many NSAIDs are also available at higher prescription doses.
-
-The most powerful pain relievers are opioids, sometimes called narcotics. They include strong prescription pain relievers such as oxycodone, hydrocodone, or morphine. Opioids are sometimes used to treat moderate to severe pain. Your provider may give you a prescription to reduce pain after you have had a major injury or surgery.
-
-Opioids are very effective, but they can sometimes have serious side effects. There is also a risk of addiction. Because of the risks, you must use them only under your provider's supervision.
-
-## What are some non-drug treatments for pain?
-
-Pain relievers are just one part of a pain treatment plan. Environmental factors, stress, and beliefs about pain may affect the way you feel about pain and respond to treatment.
-
-There are many things you can do to help ease pain. Treatment depends on the cause and type of pain. It's important to check with your provider before trying any of them. A few non-drug treatments for pain include:
-
-- Acupuncture- Hot or cold packs- Massage therapy- Physical therapy- Relaxation techniques
+## Precautions and Warnings
+- **NSAID Warning:** Diclofenac can significantly increase the risk of serious cardiovascular events (like heart attacks or strokes), which can be fatal. This risk increases with duration of use and in patients with pre-existing heart disease or cardiovascular risk factors.
+- Diclofenac also increases the risk of severe gastrointestinal bleeding, ulceration, and perforation of the stomach or intestines. It should be used with extreme caution in patients with a history of ulcers or stomach bleeding.
+- Do not use diclofenac immediately before or after heart coronary artery bypass graft (CABG) surgery.
+- Avoid taking diclofenac concurrently with other oral NSAIDs (like ibuprofen or naproxen) or aspirin, as this increases the risk of severe side effects.

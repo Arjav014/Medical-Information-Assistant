@@ -1,13 +1,34 @@
-# Urine and Urination
+# Painful Urination
 
-**Source:** [MedlinePlus](https://medlineplus.gov/urineandurination.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/ency/article/003145.htm)
 
-Your kidneys make urine by filtering wastes and extra water from your blood. The waste is called urea. Your blood carries it to the kidneys. From the kidneys, urine travels down two thin tubes called ureters to the bladder. The bladder stores urine until you are ready to urinate. It swells into a round shape when it is full and gets smaller when empty. If your urinary system is healthy, your bladder can hold up to 16 ounces (2 cups) of urine comfortably for 2 to 5 hours.
+## Overview
+Painful urination (dysuria) is any pain, discomfort, burning, or stinging sensation felt during or immediately after urination. It is a common symptom of urinary tract irritation or infection and can affect both men and women.
 
-## You may have problems with urination if you have
+## Common Causes
+- Urinary tract infection (UTI), the most common cause
+- Sexually transmitted infections (STIs), such as chlamydia, gonorrhea, or herpes
+- Kidney stones or bladder stones
+- Vaginal infection or inflammation (vaginitis or yeast infection)
+- Prostate infection or inflammation (prostatitis) in men
+- Chemical irritation from soaps, bubble baths, or personal hygiene products
+- Urethral stricture (narrowing of the urethra)
 
-- Kidney failure- Urinary tract infections- An enlarged prostate- Bladder control problems like  incontinence, overactive bladder, or interstitial cystitis- A blockage that prevents you from emptying your bladder
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Painful urination accompanied by a high fever, chills, or shaking
+- Severe, sharp pain in the lower back, side (flank pain), or groin
+- Blood in your urine (pink, red, or dark-colored urine)
+- Inability to pass urine, or difficulty starting to urinate
+- Discharge from the penis or vagina
+- Painful urination in a pregnant woman
 
-Some conditions may also cause you to have blood or protein in your urine. If you have a urinary problem, see your health care provider. Urinalysis and other urine tests can help to diagnose the problem. Treatment depends on the cause.
+## When to Contact a Medical Professional
+- Any new episode of painful urination (requires medical evaluation to check for infection)
+- Painful urination that does not resolve after a couple of days
+- Painful urination in children or elderly adults
 
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Self-Care and Home Remedies
+- Drink plenty of water throughout the day to help flush bacteria out of your urinary tract.
+- Avoid bubble baths, scented soaps, and harsh hygiene products that can cause irritation.
+- Avoid bladder irritants such as caffeine, alcohol, carbonated drinks, and spicy foods.
+- Wear loose-fitting, breathable cotton underwear and practice good hygiene.

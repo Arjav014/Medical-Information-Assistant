@@ -1,40 +1,28 @@
-# Weight Control
+# Weight Management Guidelines
 
 **Source:** [MedlinePlus](https://medlineplus.gov/weightcontrol.html)
 
-## Why is weight control important?
+## Overview
+Weight management guidelines outline evidence-based practices for achieving and maintaining a healthy body weight. Long-term weight management is built on sustainable lifestyle changes rather than restrictive short-term dieting.
 
-If you are struggling with your weight, you are not alone. In the United States, more than 70 percent of adults are overweight or have obesity. Having this extra weight raises your risk for many health conditions, such as type 2 diabetes, heart disease, kidney disease, and certain cancers.
+## Key Recommendations
+- Adopt a healthy, balanced eating pattern that focuses on whole foods, vegetables, fruits, lean proteins, and whole grains, while limiting processed foods and added sugars.
+- Engage in regular physical activity, aiming for 150 to 300 minutes of moderate-intensity exercise per week to assist in weight maintenance.
+- Monitor portion sizes and practice mindful eating, eating slowly and stopping when you are comfortably satisfied.
+- Set realistic, gradual weight loss goals (such as losing 1 to 2 pounds per week), which are more sustainable over time.
+- Prioritize stress management and adequate sleep (7-9 hours), as sleep deprivation and chronic stress elevate cortisol, which increases appetite and fat storage.
+- Track progress, such as keeping a food journal or weighing yourself weekly under consistent conditions.
 
-Reaching and staying at a healthy weight can be challenging. But having a healthy lifestyle, including healthy eating patterns and regular physical activity, can help you lose weight. It can also lower your chance of developing weight-related health conditions.
+## Health Benefits
+- Lowers the risk of type 2 diabetes, heart disease, high blood pressure, and stroke.
+- Reduces joint pain and stress on the knees, hips, and lower back, improving mobility.
+- Improves respiratory function and lowers the risk of sleep apnea.
+- Boosts energy levels, self-esteem, and overall physical vitality.
 
-## What factors affect weight and health?
+## Common Obstacles and How to Overcome Them
+- **Fad Diets:** Trying restrictive 'crash' diets that are impossible to maintain. *How to overcome:* Shift focus from restriction to adding healthy habits (e.g., adding a serving of vegetables to meals), and prioritize foods you enjoy.
+- **Emotional Eating:** Eating in response to stress, boredom, or sadness. *How to overcome:* Learn to distinguish physical hunger from emotional hunger. Practice alternative actions when emotional cues arise, such as journaling, calling a friend, or taking a walk.
 
-You gain weight when you take in more calories (through food and drinks) than you use up from physical activity and daily living. But there are many different factors that can affect weight gain, such as:
-
-- The world around you. Your home, community, and workplace all may affect how you make daily lifestyle choices. For example:
-
-- It is often easier to find food and beverages high in calories, sugar, and fat. For instance, vending machines, cafeterias, and special events may not offer healthy, lower calorie options.- Less healthy foods may be cheaper than healthier foods.- Many people are getting less physical activity because they are spending more time using smartphones and other devices.
-- Families. Overweight and obesity tend to run in families. This suggests that genes may play a role in weight gain. Families may also share eating and lifestyle habits. For example, some families may often have foods and drinks that are high in calories, sugar, and fat. And some families may tend to be less active and spend more time doing things like sitting and watching TV or using computers.- Not enough sleep. People who don't get enough sleep may eat more calories and snack more.- Emotions. Some people eat when they feel bored, sad, or stressed, even if they are not hungry.- Medicines and health conditions. Taking certain medicines, such as steroids and certain antidepressants, can lead to weight gain. Some chronic health problems can also cause you to gain weight. A few examples are Cushing's syndrome and polycystic ovary syndrome (PCOS).
-
-## How can I get to and stay at a healthy weight?
-
-Getting to and staying at a healthy weight involves finding a balance of food and activity. To lose weight, you need to take in fewer calories than you use up. Some ways to do this are:
-
-- Eating more nutrient-rich foods, such as foods with lots of vitamins, minerals, and fiber.- Eating and drinking less of the foods and beverages that have lots of calories, salt, sugar, and fat.- Limiting alcohol.- Finding healthier ways to cook, such as using healthier oils to cook with and baking or grilling instead of frying foods.- Getting more physical activity. The general recommendation is for adults to get 150 minutes of physical activity each week. This time can be broken down into short bursts of activity throughout your day. Types of physical activity include:
-
-- Aerobic activity, which is also called cardio. It uses your large muscle groups (chest, legs, and back) to speed up your heart rate and breathing.- Muscle-strengthening activity, which is also called strength training. It works your muscles by making you push or pull against something.
-
-You may decide to do these lifestyle changes on your own, or you may decide to try a weight-loss diet or program. Before you start, it's important to check with your health care provider first. Your provider can tell you what a healthy weight is for you, help you set goals, and give you tips on how to lose weight.
-
-## What are weight management medicines?
-
-If making lifestyle changes or doing a weight-loss program are not enough to help you lose weight, your provider may prescribe medicines. These medicines are meant to help people who have weight-related health conditions and should be used along with healthy eating and physical activity. The prescription medicines to treat overweight and obesity work in different ways. Some may help you feel less hungry or full sooner. Others may make it harder for your body to absorb fat from the foods you eat.
-
-Another treatment is weight loss surgery. Your provider may recommend the surgery if you have severe obesity or serious obesity-related health problems and you have not been able to lose enough weight.
-
-## How can I maintain my weight loss?
-
-Maintaining weight loss can be challenging, and it's normal to slip back into old habits sometimes. The key is to keep a healthy balance of food and activity that works for you. Checking your weight regularly can help you notice small changes early and stay on track. And if you have a setback, don't be discouraged, simply refocus on your healthy habits and keep going.
-
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Additional Safety and Precautions
+- Consult a healthcare professional before initiating a weight management plan, especially if you have cardiovascular conditions, metabolic disorders, or plan to use weight loss medications.
+- Avoid weight loss supplements or over-the-counter diet pills that promise fast results, as they are often unregulated and can be dangerous.

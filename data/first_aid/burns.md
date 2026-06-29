@@ -1,13 +1,30 @@
-# Burns
+# Burns First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/burns.html)
 
-A burn is damage to your body's tissues caused by heat, chemicals, electricity, sunlight, or radiation. Scalds from hot liquids and steam, building fires and flammable liquids and gases are the most common causes of burns. Another kind is an inhalation injury, caused by breathing smoke.
+## Overview
+Burns are tissue damage resulting from heat, chemicals, electricity, sunlight, or radiation. First aid varies based on the burn's severity (first, second, or third degree). Quick cooling and dressing are vital.
 
-## There are three types of burns
+## Immediate Action Steps (First Aid)
+- Stop the burning process immediately: extinguish flames, remove the heat source, or brush off dry chemicals.
+- Cool the burn immediately with cool (not cold) running tap water for 10 to 20 minutes.
+- Remove jewelry, rings, or tight clothing gently from the burned area before swelling begins.
+- Cover the burn loosely with a clean, sterile, non-stick bandage or clean plastic wrap to protect the skin.
+- Give over-the-counter pain relievers (like ibuprofen or acetaminophen) if safe for the patient.
 
-- First-degree burns damage only the outer layer of skin - Second-degree burns damage the outer layer and the layer underneath- Third-degree burns damage or destroy the deepest layer of skin and tissues underneath
+## What NOT to Do
+- Do not apply ice, ice water, or extremely cold water to the burn, which can cause tissue damage (frostbite) and hypothermia.
+- Do not apply butter, oil, grease, toothpaste, or ointments to a fresh burn, as they trap heat, delay cooling, and increase infection risk.
+- Do not pop blisters or peel off burned skin, which leaves the area vulnerable to bacterial infection.
+- Do not touch or try to remove clothing that is stuck to a severe burn.
 
-Burns can cause swelling, blistering, scarring and, in serious cases, shock, and even death. They also can lead to infections because they damage your skin's protective barrier. Treatment for burns depends on the cause of the burn, how deep it is, and how much of the body it covers. Antibiotic creams can prevent or treat infections.  For more serious burns, treatment may be needed to clean the wound, replace the skin, and make sure the patient has enough fluids and nutrition.
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- Large burns (larger than the size of the patient's palm).
+- Burns affecting the face, hands, feet, groin, buttocks, or major joints.
+- All chemical or electrical burns.
+- Third-degree burns: dry, leathery, white, or charred skin, which are often painless due to nerve damage.
+- Difficulty breathing, hoarseness, or coughing after smoke inhalation.
 
-NIH: National Institute of General Medical Sciences
+## When to Contact a Doctor
+- For second-degree burns that blister and do not heal within a week.
+- If the burn shows signs of infection (increased redness, swelling, pus, or fever).

@@ -1,45 +1,29 @@
-# Staphylococcal Infections
+# Cuts and Wounds First Aid
 
-**Source:** [MedlinePlus](https://medlineplus.gov/staphylococcalinfections.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/ency/article/000043.htm)
 
-## What are Staphylococcal (staph) infections?
+## Overview
+Minor cuts, scrapes, and lacerations are common injuries that break the skin. Proper cleaning, disinfection, and dressing prevent bacterial infection and minimize scarring.
 
-Staphylococcus (staph) is a group of bacteria. There are more than 30 types. A type called Staphylococcus aureus causes most infections.
+## Immediate Action Steps (First Aid)
+- Wash your hands with soap before touching the wound to prevent germ transmission.
+- Apply gentle pressure with a clean cloth to stop any bleeding.
+- Clean the wound by rinsing it under cool, running tap water for a few minutes.
+- Clean the surrounding skin with soap, but avoid getting soap directly in the wound to prevent irritation.
+- Use tweezers cleaned with alcohol to remove any dirt or debris if it does not wash away.
+- Apply a thin layer of antibiotic ointment or petroleum jelly to keep the wound moist.
+- Cover with a sterile bandage or gauze pad. Change the bandage daily or whenever it gets wet or dirty.
 
-## Staph bacteria can cause many different types of infections, including
+## What NOT to Do
+- Do not use harsh chemicals like hydrogen peroxide, rubbing alcohol, or iodine directly on the wound, as they can damage healthy tissue and delay healing.
+- Do not blow on the wound, which can introduce bacteria from your mouth.
 
-- Skin infections, which are the most common types of staph infections.- Bacteremia, an infection of the bloodstream. This can lead to sepsis, a very serious immune response to infection.- Bone infections.- Endocarditis, an infection of the inner lining of the heart chambers and valves.- Food poisoning.- Pneumonia.- Toxic shock syndrome (TSS), a life-threatening condition caused by toxins from certain types of bacteria.
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The wound is deep, gaping, or exposes fat, muscle, or bone.
+- Bleeding is severe or does not stop after 10 minutes of direct pressure.
+- The wound was caused by a high-pressure impact or projectile.
 
-## What causes staph infections?
-
-Some people carry staph bacteria on their skin or in their noses, but they do not get an infection. But if they get a cut or wound, the bacteria can enter the body and cause an infection.
-
-Staph bacteria can spread from person to person. They can also spread on objects, such as towels, clothing, door handles, athletic equipment, and remotes. If you have staph and do not handle food properly when you are preparing it, you can also spread staph to others.
-
-## Who is more likely to get a staph infection?
-
-Anyone can develop a staph infection, but certain people are more likely to get one, including those who:
-
-- Have a chronic condition such as diabetes, cancer, vascular disease, eczema, and lung disease- Have a weakened immune system, such as from HIV, medicines to prevent organ rejection, or chemotherapy- Had surgery- Are in the hospital- Use a catheter, breathing tube, or feeding tube- Have an implanted device, such as a pacemaker or artificial joint or heart valve- Have burns, especially if they are deep or cover a large area of the body- Are on dialysis- Inject illegal drugs- Do contact sports, since you may have skin-to-skin contact with others or share equipment
-
-## What are the symptoms of staph infections?
-
-## The symptoms of a staph infection depend on the type of infection
-
-- Skin infections can look like pimples or boils. They may be red, swollen, and painful. Sometimes there is pus or other drainage. They can turn into impetigo, which turns into a crust on the skin, or cellulitis, a swollen, red area of skin that feels hot.- Bone infections can cause pain, swelling, warmth, and redness in the infected area. You may also have chills and a fever.- Endocarditis causes some flu-like symptoms: fever, chills, and fatigue. It also causes symptoms such as rapid heartbeat, shortness of breath, and fluid buildup in your arms or legs.- Food poisoning typically causes nausea and vomiting, diarrhea, and fever. If you lose too many fluids, you may also become dehydrated. - Pneumonia symptoms include a high fever, chills, and cough that doesn't get better. You may also have chest pain and shortness of breath.- Toxic shock syndrome (TSS) causes high fever, sudden low blood pressure, vomiting, diarrhea, and confusion. You may have a sunburn-like rash somewhere on your body. TSS can lead to organ failure.
-
-## How are staph infections diagnosed?
-
-Your health care provider will do a physical exam and ask about your symptoms. Often, providers can tell if you have a staph skin infection by looking at it. To check for other types of staph infections, providers may do a culture, with a skin scraping, tissue sample, stool sample, or throat or nasal swabs. There may be other tests, such as imaging tests, depending on the type of infection.
-
-## What are the treatments for staph infections?
-
-Treatment for staph infections is antibiotics. Depending on the type of infection, the antibiotics might be a cream, ointment, medicines (to swallow), or intravenous (IV) medicine. If you have an infected wound, your provider might drain it. Sometimes you may need surgery for bone infections.
-
-Some staph infections, such as MRSA (methicillin-resistant Staphylococcus aureus), are resistant to many antibiotics. There are still certain antibiotics that can treat these infections.
-
-## Can staph infections be prevented?
-
-## Certain steps can help to prevent staph infections
-
-- Use good hygiene, including washing your hands often.- Don't share towels, sheets, or clothing with someone who has a staph infection.- It's best not to share athletic equipment. If you do need to share, make sure that it is properly cleaned and dried before you use it.- Practice food safety, including not preparing food for others when you have a staph infection.- If you have a cut or wound, keep it covered.
+## When to Contact a Doctor
+- If the wound is dirty or from a rusty object and the patient hasn't had a tetanus shot in the past 5-10 years.
+- If the wound shows signs of infection (redness, warmth, throbbing pain, swelling, or pus).
+- If the edges of the cut are gaping and require stitches.

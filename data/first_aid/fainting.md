@@ -1,11 +1,28 @@
-# Fainting
+# Fainting First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/fainting.html)
 
-Fainting is a temporary loss of consciousness. If you're about to faint, you'll feel dizzy, lightheaded, or nauseous. Your field of vision may "white out" or "black out."  Your skin may be cold and clammy.  You lose muscle control at the same time, and may fall down.
+## Overview
+Fainting (syncope) is a temporary, sudden loss of consciousness caused by a temporary decrease in blood flow to the brain. It is usually brief, and the person recovers quickly.
 
-Fainting usually happens when your blood pressure drops suddenly, causing a decrease in blood flow to your brain. It is more common in older people. Some causes of fainting include:
+## Immediate Action Steps (First Aid)
+- If someone feels faint: Have them sit or lie down. If sitting, have them put their head between their knees.
+- If someone has fainted: Lay them flat on their back.
+- Elevate their legs about 12 inches (30 cm) to help restore blood flow to the brain.
+- Loosen any tight clothing (collars, ties, belts).
+- Check their airway and breathing. If they are not breathing, begin CPR and call 911.
+- Place the person on their side (recovery position) if they vomit or are congested.
+- Keep the person lying down for at least 10-15 minutes after they wake up. Do not let them stand up too quickly.
 
-- Heat or dehydration - Emotional distress - Standing up too quickly - Certain medicines - Drop in blood sugar - Heart problems
+## What NOT to Do
+- Do not splash water on the person's face or try to revive them with ammonia inhalants (smelling salts).
+- Do not give them anything to eat or drink until they are fully conscious and alert.
 
-When someone faints, make sure that the airway is clear and check for breathing. The person should stay lying down for 10-15 minutes.  Most people recover completely. Fainting is usually nothing to worry about, but it can sometimes be a sign of a serious problem. If you faint, it's important to see your health care provider and find out why it happened.
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- The person does not regain consciousness within 1-2 minutes.
+- Fainting is accompanied by chest pain, shortness of breath, confusion, or difficulty speaking.
+- The person is pregnant, elderly, or has a history of heart disease.
+- The person fell from a height or sustained a head injury during the faint.
+
+## When to Contact a Doctor
+- If this is the person's first fainting spell, or if they faint frequently.

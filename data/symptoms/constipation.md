@@ -2,12 +2,35 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/constipation.html)
 
-Constipation means having fewer than three bowel movements a week. The stool (poop) can be hard and dry. Sometimes it is painful to pass. At one time or another, almost everyone gets constipated. In most cases, it lasts a short time and is not serious.
+## Overview
+Constipation is a common condition characterized by infrequent bowel movements (typically fewer than three times a week), difficulty passing stool, or passing hard, dry stools. It occurs when stool moves too slowly through the digestive tract, allowing the colon to absorb too much water.
 
-## There are many things you can do to prevent constipation. They include
+## Common Causes
+- A diet low in dietary fiber
+- Dehydration or inadequate fluid intake
+- Lack of regular physical activity or exercise
+- Ignoring or delaying the urge to have a bowel movement
+- Certain medications (e.g., opioid pain relievers, iron supplements, calcium channel blockers, antacids)
+- Irritable bowel syndrome (IBS) or other gastrointestinal disorders
+- Changes in lifestyle or routine, such as travel or pregnancy
 
-- Eating more fruits, vegetables and grains, which are high in fiber- Drinking plenty of water and other liquids- Getting enough exercise- Taking time to have a bowel movement when you need to- Using laxatives only if your health care provider says you should- Asking your provider if medicines you take may cause constipation
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Severe, constant abdominal pain or cramping
+- Blood in your stool or bleeding from your rectum
+- Inability to pass gas or stool at all (suspected bowel obstruction)
+- Unexplained weight loss accompanied by constipation
+- Constipation alternating with frequent diarrhea
+- Constipation accompanied by vomiting or a high fever
 
-It's not important that you have a bowel movement every day. If your bowel habits change, however, check with your provider.
+## When to Contact a Medical Professional
+- Constipation that is new, unusual, or lasts longer than two weeks
+- Symptoms that do not improve after making dietary and lifestyle modifications
+- Stools that are consistently narrow or pencil-thin
+- Constipation in older adults that starts suddenly
 
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Self-Care and Home Remedies
+- Gradually increase your intake of high-fiber foods, such as fresh fruits, vegetables, whole grains, and legumes.
+- Drink plenty of water and clear fluids throughout the day.
+- Engage in regular physical exercise, such as walking or cycling.
+- Do not ignore the urge to have a bowel movement; establish a regular toilet routine.
+- Consult a pharmacist or doctor before using over-the-counter laxatives or stool softeners.

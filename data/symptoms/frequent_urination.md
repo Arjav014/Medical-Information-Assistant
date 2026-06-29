@@ -1,13 +1,36 @@
-# Urine and Urination
+# Frequent Urination
 
-**Source:** [MedlinePlus](https://medlineplus.gov/urineandurination.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/ency/article/003140.htm)
 
-Your kidneys make urine by filtering wastes and extra water from your blood. The waste is called urea. Your blood carries it to the kidneys. From the kidneys, urine travels down two thin tubes called ureters to the bladder. The bladder stores urine until you are ready to urinate. It swells into a round shape when it is full and gets smaller when empty. If your urinary system is healthy, your bladder can hold up to 16 ounces (2 cups) of urine comfortably for 2 to 5 hours.
+## Overview
+Frequent urination is the need to urinate more often than usual. It is different from urinary incontinence (accidental leakage). If frequent urination is accompanied by an abnormally large volume of urine, it is called polyuria. Frequent urination can disrupt daily activities and sleep patterns (nocturia).
 
-## You may have problems with urination if you have
+## Common Causes
+- Urinary tract infection (UTI), the most common cause
+- Diabetes mellitus (Type 1 or Type 2), due to the body trying to flush out excess glucose
+- Pregnancy, as the growing uterus puts pressure on the bladder
+- Prostate enlargement (Benign Prostatic Hyperplasia / BPH) in men
+- Use of diuretics (water pills) or consuming large amounts of caffeine or alcohol
+- Anxiety or high stress levels
+- Interstitial cystitis (painful bladder syndrome)
 
-- Kidney failure- Urinary tract infections- An enlarged prostate- Bladder control problems like  incontinence, overactive bladder, or interstitial cystitis- A blockage that prevents you from emptying your bladder
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Frequent urination accompanied by a high fever, chills, or shaking
+- Severe pain in the lower back, side (flank), or groin area
+- Blood in your urine (hematuria), making it pink, red, or cola-colored
+- Sudden difficulty urinating or complete inability to pass urine
+- Discharge from the penis or vagina
+- Frequent urination accompanied by excessive, unquenchable thirst and unexplained weight loss
 
-Some conditions may also cause you to have blood or protein in your urine. If you have a urinary problem, see your health care provider. Urinalysis and other urine tests can help to diagnose the problem. Treatment depends on the cause.
+## When to Contact a Medical Professional
+- Frequent urination that starts suddenly and has no obvious cause (like increased fluid intake)
+- Symptoms that disrupt your sleep, work, or social life
+- Frequent urination in men, which requires a prostate check
+- Symptoms that persist or worsen over several days
 
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Self-Care and Home Remedies
+- Limit consumption of bladder irritants, including caffeine, alcohol, carbonated drinks, and artificial sweeteners.
+- Avoid drinking large amounts of fluids in the hours leading up to bedtime.
+- Practice pelvic floor muscle exercises (Kegels) to strengthen the bladder control muscles.
+- Maintain a healthy weight to reduce pressure on the bladder.
+- Monitor your fluid intake and urination patterns in a diary to share with your doctor.

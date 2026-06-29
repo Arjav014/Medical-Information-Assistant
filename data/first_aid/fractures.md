@@ -1,49 +1,28 @@
-# Fractures
+# Fractures First Aid
 
 **Source:** [MedlinePlus](https://medlineplus.gov/fractures.html)
 
-## What is a fracture?
+## Overview
+A fracture is a broken bone. It requires immobilization to prevent further tissue damage, blood loss, or nerve injury until professional medical care is available.
 
-A fracture is a break in a bone. Fractures are usually caused by injuries. Since they can sometimes be serious, it's important to get medical care right away if you think you have a fracture.
+## Immediate Action Steps (First Aid)
+- Stop any bleeding by applying direct pressure with a clean cloth.
+- Do not try to move or realign the bone.
+- Immobilize the injured area. Apply a splint (using rolled-up newspapers, wooden boards, or cardboard) to the joints above and below the broken bone. Secure the splint with bandages or tape, but not too tightly.
+- Apply an ice pack wrapped in a towel to reduce swelling and ease pain.
+- Elevate the injured area if possible, without causing pain.
+- Treat the person for shock: lay them flat, elevate feet slightly (if it doesn't cause pain to the fracture), and keep them warm.
 
-## What are the different types of fractures?
+## What NOT to Do
+- Do not push back any protruding bone in an open (compound) fracture. Cover it with a sterile dressing.
+- Do not test the bone's strength by moving it or attempting to walk on it.
+- Do not give the person anything to eat or drink, in case surgery is required.
 
-There are different ways to describe fractures. For example, there are different types of fractures based on:
+## When to Seek Emergency Medical Care (Call 911 / Go to ER)
+- Suspected fracture of the neck, spine, skull, pelvis, thigh, or chest.
+- An open fracture (bone protruding through the skin).
+- The limb is cold, pale, blue, or numb (indicating loss of blood supply).
+- Severe pain, deformity, or inability to control bleeding.
 
-- Whether the bone is partially or completely broken.- Whether the bone breaks through the skin; if it does, it's called an open (or compound) fracture. If not, it's a closed fracture.- The direction or shape of the break, for example if it's in a line across the bone or if it has some kind of pattern.- The cause of the break. For example, a stress fracture is a small break in a bone that is often caused by overuse.- Which bone is broken, for example facial fractures include nose and jaw fractures.
-
-## What causes fractures?
-
-Fractures commonly happen because of car accidents, falls, or sports injuries. Overuse and repetitive motions can also cause fractures.
-
-Low bone density and osteoporosis are conditions which cause weakening of your bones. Having one of these conditions makes you much more likely to break a bone.
-
-## What are the symptoms of a fracture?
-
-The symptoms of a fracture can vary, depending on which bone you broke. But they may include:
-
-- Intense pain- Deformity, for example a limb that looks out of place- Swelling, bruising, or tenderness around the injury- Trouble moving the injured part
-
-If you think that you may have broken a bone, get medical care right away.
-
-## How are fractures diagnosed?
-
-To find out if you have a fracture, your health provider will do a physical exam and ask about your injury. They will also likely order an x-ray or other imaging test to see if your bone is broken.
-
-## What are the treatments for fractures?
-
-The most common treatment for a fracture is for you to wear a cast or a splint. This will keep your bone from moving while it heals. How long you need to wear it will depend on the type of fracture and which bone is affected. But it's often for several weeks. Your provider will let you know when you can get it off.
-
-In some cases, you may need surgery to put in plates, pins, or screws to keep the bone in place.
-
-## Can fractures be prevented?
-
-## There are steps you can take to lower your risk of fractures
-
-## - Keeping your bones strong by
-
-- Getting enough calcium and vitamin D in your diet- Getting regular physical activity, including weight bearing exercises such as walking, tennis, and dancing- Getting treatment for low bone density or osteoporosis (if needed)
-
-## - Wearing protective equipment when you do sports- Preventing falls by
-
-- Getting rid of any tripping hazards in your home- Being careful when walking on wet or icy surfaces- Choosing the right footwear
+## When to Contact a Doctor
+- All suspected fractures require immediate medical evaluation and X-rays.

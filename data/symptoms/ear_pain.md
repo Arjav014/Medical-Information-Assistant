@@ -1,15 +1,36 @@
-# Throat Cancer
+# Ear Pain
 
-**Source:** [MedlinePlus](https://medlineplus.gov/throatcancer.html)
+**Source:** [MedlinePlus](https://medlineplus.gov/ency/article/003046.htm)
 
-Throat cancer is a type of head and neck cancer. Throat cancer has different names, depending on which part of the throat is affected. The different parts of your throat are called the oropharynx, the hypopharynx, the nasopharynx, and the larynx, or voice box.
+## Overview
+Ear pain, or an earache, is discomfort felt in the outer, middle, or inner ear. It can be sharp, dull, throbbing, constant, or intermittent, and can affect one or both ears. Ear pain is very common, especially in children, and can be caused by problems within the ear itself or referred pain from nearby structures like the throat or jaw.
 
-The main risk factors for throat cancer are tobacco use and heavy drinking. Certain types of throat cancer also have other risk factors. For example, having HPV is a risk factor for oropharyngeal cancer.
+## Common Causes
+- Middle ear infection (otitis media), very common in children
+- Outer ear infection (swimmer's ear), caused by water or moisture remaining in the ear canal
+- Sinusitis, common colds, or nasal congestion causing pressure in the Eustachian tube
+- Temporomandibular joint (TMJ) disorders (jaw joint issues)
+- Sore throat, tonsillitis, or tooth infections (referred pain)
+- Barotrauma (changes in air pressure, such as during flights or diving)
+- Earwax buildup or foreign objects stuck in the ear canal
 
-## Symptoms of throat cancer may include
+## Possible Risks and Red Flags (When to Seek Immediate Medical Attention)
+- Severe ear pain that stops suddenly (can indicate a ruptured eardrum)
+- Ear pain accompanied by a stiff neck, high fever, chills, or confusion
+- Swelling, redness, or tenderness behind the ear over the bone (mastoiditis)
+- Discharge that is bloody or contains pus draining from the ear canal
+- Sudden, severe hearing loss or extreme dizziness/vertigo
+- Weakness or drooping in the facial muscles on the affected side
 
-- A sore throat that does not go away- A lump in the neck- Pain or ringing in the ears- Trouble swallowing- Ear pain
+## When to Contact a Medical Professional
+- Ear pain that does not improve within 48 to 72 hours
+- Ear pain accompanied by a high fever, especially in children
+- Fluid or discharge draining from the ear
+- Ear pain that worsens when moving the jaw or pulling on the earlobe
 
-To diagnose throat cancers, doctors may do a physical exam and history, imaging tests, and a biopsy. You may also need other tests, depending on the type of cancer. Treatments include surgery, radiation therapy, and chemotherapy. Treatment for some types of throat cancer may also include targeted therapy. Targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
-
-NIH: National Cancer Institute
+## Self-Care and Home Remedies
+- Apply a warm or cool compress (such as a damp washcloth) to the outside of the affected ear.
+- Keep the ear dry; avoid swimming or letting water enter the ear canal during showers.
+- Use over-the-counter pain relievers like ibuprofen or acetaminophen to manage discomfort.
+- Rest in an upright position (propped up with pillows) to help relieve middle ear pressure.
+- Do not insert cotton swabs, bobby pins, or any other objects into the ear canal, as this can pack wax or puncture the eardrum.

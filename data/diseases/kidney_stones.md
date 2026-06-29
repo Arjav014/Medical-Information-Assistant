@@ -2,14 +2,36 @@
 
 **Source:** [MedlinePlus](https://medlineplus.gov/kidneystones.html)
 
-A kidney stone is a solid piece of material that forms in the kidney from substances in the urine. It may be as small as a grain of sand or as large as a pearl. Most kidney stones pass out of the body without help from a doctor. But sometimes a stone will not go away. It may get stuck in the urinary tract, block the flow of urine and cause great pain.
+## Overview
+Kidney stones (nephrolithiasis) are hard, crystalline deposits made of minerals and acid salts (typically calcium oxalate) that form inside the kidneys. They cause severe pain when they pass from the kidney through the ureters to the bladder.
 
-## The following may be signs of kidney stones that need a doctor's help
+## Symptoms
+- Severe, sharp pain in the side and back, below the ribs (flank pain)
+- Pain that radiates to the lower abdomen and groin area
+- Pain that comes in waves and fluctuates in intensity
+- Pain or burning sensation during urination
+- Pink, red, or brown urine (hematuria) or cloudy/foul-smelling urine
+- Nausea and vomiting
+- Fever and chills (if an infection is present)
 
-- Extreme pain in your back or side that will not go away- Blood in your urine- Fever and chills- Vomiting- Urine that smells bad or looks cloudy- A burning feeling when you urinate
+## Causes and Transmission
+- High concentration of crystal-forming minerals (calcium, oxalate, uric acid) relative to fluid in the urine.
+- Primary cause is chronic dehydration (inadequate water intake).
+- Diets high in sodium, animal protein, or oxalate-rich foods.
+- Obesity, digestive diseases, gastric bypass surgery, and family history.
+- Non-contagious condition.
 
-Your doctor will diagnose a kidney stone with urine, blood, and imaging tests.
+## Treatment and Management
+- For small stones: drinking plenty of fluids (2-3 liters/day), taking pain medications, and alpha-blockers to relax ureter muscles.
+- For large stones or those causing obstruction: Extracorporeal Shock Wave Lithotripsy (ESWL) to shatter stones, ureteroscopy with laser fragmentation, or percutaneous nephrolithotomy (surgery).
+- Treating any underlying metabolic issues or infections.
 
-If you have a stone that won't pass on its own, you may need treatment. It can be done with shock waves; with a scope inserted through the tube that carries urine out of the body, called the urethra; or with surgery.
+## Possible Risks and Complications
+- Urinary tract obstruction (blocking urine flow).
+- Kidney damage or loss of function if the obstruction is left untreated.
+- Recurrent urinary tract infections (UTIs) or severe kidney infections (pyelonephritis).
 
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Prevention
+- Stay well-hydrated: drink enough water to produce at least 2 liters of clear urine daily.
+- Reduce dietary sodium and limit animal protein intake.
+- Eat calcium-rich foods alongside oxalate-rich foods to bind oxalate in the gut before it reaches the kidneys.

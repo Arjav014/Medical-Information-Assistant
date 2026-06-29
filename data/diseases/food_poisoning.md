@@ -1,19 +1,36 @@
-# Foodborne Illness
+# Food Poisoning
 
 **Source:** [MedlinePlus](https://medlineplus.gov/foodborneillness.html)
 
-Each year, around 48 million people in the United States get sick from contaminated food. Common causes include bacteria and viruses. Less often, the cause may be a parasite or a harmful chemical, such as a high amount of pesticides. Symptoms of foodborne illness depend on the cause. They can be mild or serious. They usually include:
+## Overview
+Food poisoning (foodborne illness) is an acute gastrointestinal disorder caused by consuming food or water contaminated with pathogenic bacteria, viruses, parasites, or their toxins.
 
-- Upset stomach- Abdominal cramps- Nausea and vomiting- Diarrhea- Fever- Dehydration
+## Symptoms
+- Nausea and vomiting
+- Watery or bloody diarrhea
+- Abdominal pain and cramping
+- Fever and chills
+- Headache and muscle weakness
 
-Most foodborne illnesses are acute. This means that they happen suddenly and last a short time.
+## Causes and Transmission
+- Contamination of food by bacteria (e.g., Salmonella, E. coli, Listeria, Campylobacter), viruses (e.g., Norovirus), or parasites.
+- Occurs due to improper food storage, undercooking, poor hand hygiene, or cross-contamination during preparation.
+- Not directly contagious from person to person (except through fecal-oral route due to inadequate handwashing).
 
-It takes several steps to get food from the farm or fishery to your dining table. Contamination can happen during any of these steps. For example, it can happen to:
+## Treatment and Management
+- The primary treatment is fluid replacement: drink plenty of water, broths, or oral rehydration solutions in small, frequent sips.
+- Rest.
+- Avoid anti-diarrheal medications without a doctor's advice, as they can prevent the body from expelling the toxins.
+- Intravenous fluids in severe cases of dehydration.
+- Antibiotics may be prescribed for specific, severe bacterial food poisoning (e.g., Listeria).
 
-- Raw meat during slaughter- Fruits and vegetables when they are growing or when they are processed- Refrigerated foods when they are left on a loading dock in warm weather
+## Possible Risks and Complications
+- Severe dehydration and electrolyte imbalance, which can be life-threatening in infants, elderly, and immunocompromised individuals.
+- Hemolytic Uremic Syndrome (HUS): a rare complication from specific E. coli strains causing red blood cell destruction and acute kidney failure.
+- Chronic complications like reactive arthritis or Guillain-Barre syndrome (following Campylobacter infection).
 
-But it can also happen in your kitchen if you leave food out for more than 2 hours at room temperature. Handling food safely can help prevent foodborne illnesses.
-
-Most people with foodborne illness get better on their own. It is important to replace lost fluids and electrolytes to prevent dehydration. If your health care provider can diagnose the specific cause, you may get medicines such as antibiotics to treat it. For more serious illness, you may need treatment at a hospital.
-
-NIH: National Institute of Diabetes and Digestive and Kidney Diseases
+## Prevention
+- **Clean:** Wash hands, utensils, and cutting boards frequently.
+- **Separate:** Keep raw meat, poultry, and seafood separate from ready-to-eat foods.
+- **Cook:** Cook foods to safe internal temperatures (e.g., 165°F for poultry).
+- **Chill:** Refrigerate perishable foods within 2 hours of cooking or purchase.
